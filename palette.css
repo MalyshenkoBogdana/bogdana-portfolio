@@ -2300,3 +2300,20 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     transform:translateX(0) rotate(-.15deg)!important
   }
 }
+
+
+/* FRAGRANCE CAMPAIGN — broad, soft color field drawn from the blush, amber and berry imagery. */
+#selected-projects .project-fragrance .carousel::before{
+  width:142%;height:154%;left:-21%;top:-27%;
+  background:
+    radial-gradient(ellipse 44% 34% at 25% 40%,rgba(225,151,145,.34),transparent 76%),
+    radial-gradient(ellipse 42% 30% at 73% 55%,rgba(193,126,119,.25),transparent 78%),
+    radial-gradient(ellipse 34% 26% at 52% 30%,rgba(230,194,151,.3),transparent 80%),
+    radial-gradient(ellipse 36% 28% at 62% 76%,rgba(147,68,83,.13),transparent 80%);
+  filter:blur(28px);transform:rotate(-8deg)
+}
+@media(max-width:700px){
+  #selected-projects .project-fragrance .carousel::before{
+    width:148%;height:138%;left:-24%;top:-19%;filter:blur(22px)
+  }
+}
