@@ -2062,3 +2062,34 @@
 }
 
 @media(max-width:700px){#creative-explorations .work-grid[data-layout="beauty"]::after{top:-3px!important}}
+
+
+/* Mobile Beauty label placement, lightbox focus cleanup, and compact desktop collages. */
+@media(max-width:700px){
+  #exploration-groups .explore-group[data-group="beauty"] .work-grid::after{
+    left:auto!important;right:2%!important;top:33%!important;bottom:auto!important;
+    transform:translateY(-50%) rotate(-5deg)!important
+  }
+}
+.lightbox-close:focus,.lightbox-close:focus-visible{
+  outline:0!important;box-shadow:none!important;-webkit-tap-highlight-color:transparent
+}
+.portfolio-image.lightbox-return-focus:focus,
+.portfolio-video.lightbox-return-focus:focus{
+  outline:0!important;box-shadow:none!important;-webkit-tap-highlight-color:transparent
+}
+@media(min-width:701px){
+  #exploration-groups .work-grid[data-layout="surreal"]{
+    row-gap:clamp(8px,1vw,14px)!important;padding:4px 0 22px!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item{
+    width:86%!important;justify-self:center
+  }
+  #exploration-groups .work-grid[data-layout="fashion"]{
+    min-height:clamp(760px,58vw,860px)!important
+  }
+  #exploration-groups .work-grid[data-layout="fashion"] .work-item.video-work:nth-child(1){
+    grid-column:1 / span 4!important;width:100%!important;
+    transform:scale(.9) rotate(-.25deg)!important;transform-origin:top left
+  }
+}
