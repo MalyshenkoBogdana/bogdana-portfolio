@@ -75,13 +75,17 @@ const lightbox=document.createElement('dialog');lightbox.className='media-lightb
 const lightboxClose=document.createElement('button');lightboxClose.type='button';lightboxClose.className='lightbox-close';lightboxClose.setAttribute('aria-label','Close image preview');lightboxClose.textContent='×';
 const lightboxImage=document.createElement('img');lightboxImage.className='lightbox-image';
 const lightboxVideo=document.createElement('video');lightboxVideo.className='lightbox-video';lightboxVideo.controls=true;lightboxVideo.playsInline=true;lightboxVideo.preload='metadata';lightboxVideo.hidden=true;
+lightboxVideo.addEventListener('play',()=>{window.setTimeout(()=>{if(!lightboxVideo.paused)lightboxVideo.controls=false},650)});
+lightboxVideo.addEventListener('pause',()=>{lightboxVideo.controls=true});
+lightboxVideo.addEventListener('ended',()=>{lightboxVideo.controls=true});
+lightboxVideo.addEventListener('click',()=>{if(!lightboxVideo.controls&&!lightboxVideo.paused)lightboxVideo.pause()});
 lightbox.append(lightboxClose,lightboxImage,lightboxVideo);document.body.append(lightbox);
 let lightboxTrigger=null;
 function openImage(image){lightboxTrigger=image;lightboxVideo.pause();lightboxVideo.removeAttribute('src');lightboxVideo.load();lightboxVideo.hidden=true;lightboxImage.hidden=false;lightboxImage.src=image.currentSrc||image.src;lightboxImage.alt=image.alt;lightbox.showModal()}
-function openVideo(video){lightboxTrigger=video;lightboxImage.hidden=true;lightboxVideo.hidden=false;lightboxVideo.src=video.currentSrc||video.querySelector('source')?.src||'';lightboxVideo.poster=video.poster||'';lightbox.showModal();lightboxVideo.play().catch(()=>{})}
+function openVideo(video){lightboxTrigger=video;lightboxVideo.controls=true;lightboxImage.hidden=true;lightboxVideo.hidden=false;lightboxVideo.src=video.currentSrc||video.querySelector('source')?.src||'';lightboxVideo.poster=video.poster||'';lightbox.showModal();lightboxVideo.play().catch(()=>{})}
 lightboxClose.addEventListener('click',()=>lightbox.close());
 lightbox.addEventListener('click',event=>{if(event.target===lightbox)lightbox.close()});
-lightbox.addEventListener('close',()=>{lightboxImage.removeAttribute('src');lightboxVideo.pause();lightboxVideo.removeAttribute('src');lightboxVideo.load();lightboxTrigger?.focus();lightboxTrigger=null});
+lightbox.addEventListener('close',()=>{lightboxImage.removeAttribute('src');lightboxVideo.pause();lightboxVideo.removeAttribute('src');lightboxVideo.load();lightboxVideo.controls=true;lightboxTrigger?.focus({preventScroll:true});lightboxTrigger=null});
 function makePlaceholder(title,kind,bg){
   const box=document.createElement('div');box.className='asset-placeholder';box.style.setProperty('--slot',bg);
   const copy=document.createElement('div');copy.className='placeholder-copy';
