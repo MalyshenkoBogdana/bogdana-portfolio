@@ -50,7 +50,10 @@ const explorationData = [
 ];
 let currentLanguage='uk';
 const langButtons=[...document.querySelectorAll('[data-lang]')];
-function setLanguage(lang){
+function languageFromPath(){return /\/ua\/?$/.test(window.location.pathname)?'uk':/\/en\/?$/.test(window.location.pathname)?'en':'en'}
+function languageBasePath(){const path=window.location.pathname.replace(/\/(?:en|ua)\/?$/,'/');return path.endsWith('/')?path:path.slice(0,path.lastIndexOf('/')+1)}
+function setLanguage(lang,updateUrl=false){
+  if(updateUrl){const route=languageBasePath()+(lang==='uk'?'ua':'en')+'/';if(window.location.pathname!==route)window.history.pushState({language:lang},'',route+window.location.search+window.location.hash)}
   currentLanguage=lang; document.documentElement.lang=lang;
   langButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.lang===lang)));
   document.querySelectorAll('[data-uk][data-en]').forEach(el=>{el.innerHTML=el.dataset[lang]});
@@ -64,7 +67,10 @@ function setLanguage(lang){
   document.querySelectorAll('.explore-group .group-head p').forEach((el,index)=>{el.textContent=explorationData[index].description[lang]});
   document.querySelectorAll('.slide-label').forEach(el=>{el.textContent=el.closest('.project').querySelector('.slide.is-active')?.dataset.label||''});
 }
-langButtons.forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.lang)));
+langButtons.forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.lang,true)));
+window.addEventListener('popstate',()=>setLanguage(languageFromPath()));
+if('scrollRestoration' in window.history)window.history.scrollRestoration='manual';
+window.scrollTo(0,0);window.addEventListener('load',()=>window.scrollTo(0,0),{once:true});
 const lightbox=document.createElement('dialog');lightbox.className='media-lightbox';lightbox.setAttribute('aria-label','Media preview');
 const lightboxClose=document.createElement('button');lightboxClose.type='button';lightboxClose.className='lightbox-close';lightboxClose.setAttribute('aria-label','Close image preview');lightboxClose.textContent='×';
 const lightboxImage=document.createElement('img');lightboxImage.className='lightbox-image';
@@ -181,4 +187,4 @@ if('IntersectionObserver' in window&&!reduceMotion){
   const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-revealed');revealObserver.unobserve(entry.target)}}),{threshold:.08,rootMargin:'0px 0px -5% 0px'});
   revealTargets.forEach(el=>revealObserver.observe(el));
 }
-setLanguage('en');
+setLanguage(languageFromPath());
