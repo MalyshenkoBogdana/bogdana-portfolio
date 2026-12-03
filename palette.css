@@ -2323,3 +2323,26 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     filter:blur(22px)
   }
 }
+
+
+/* FRAGRANCE CAMPAIGN — more distinct color and an irregular, fully feathered silhouette. */
+#selected-projects .project-fragrance .carousel::before{
+  width:176%;height:190%;left:-38%;top:-44%;
+  border-radius:36% 64% 56% 44% / 43% 33% 67% 57%;
+  background:
+    radial-gradient(ellipse 39% 35% at 28% 43%,rgba(220,119,133,.56),transparent 78%),
+    radial-gradient(ellipse 35% 31% at 70% 55%,rgba(183,99,111,.42),transparent 78%),
+    radial-gradient(ellipse 30% 27% at 49% 30%,rgba(229,177,126,.48),transparent 82%),
+    radial-gradient(ellipse 31% 27% at 61% 76%,rgba(126,53,72,.27),transparent 82%);
+  -webkit-mask-image:radial-gradient(ellipse 61% 58% at 50% 49%,#000 38%,rgba(0,0,0,.9) 54%,rgba(0,0,0,.45) 69%,transparent 86%);
+  mask-image:radial-gradient(ellipse 61% 58% at 50% 49%,#000 38%,rgba(0,0,0,.9) 54%,rgba(0,0,0,.45) 69%,transparent 86%);
+  filter:blur(30px);transform:rotate(-11deg)
+}
+@media(max-width:700px){
+  #selected-projects .project-fragrance .carousel::before{
+    width:170%;height:168%;left:-35%;top:-34%;
+    -webkit-mask-image:radial-gradient(ellipse 64% 61% at 49% 50%,#000 36%,rgba(0,0,0,.9) 54%,rgba(0,0,0,.42) 70%,transparent 87%);
+    mask-image:radial-gradient(ellipse 64% 61% at 49% 50%,#000 36%,rgba(0,0,0,.9) 54%,rgba(0,0,0,.42) 70%,transparent 87%);
+    filter:blur(25px)
+  }
+}
