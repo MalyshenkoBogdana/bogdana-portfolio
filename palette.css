@@ -2067,7 +2067,7 @@
 /* Mobile Beauty label placement, lightbox focus cleanup, and compact desktop collages. */
 @media(max-width:700px){
   #exploration-groups .explore-group[data-group="beauty"] .work-grid::after{
-    left:auto!important;right:2%!important;top:33%!important;bottom:auto!important;
+    left:auto!important;right:2%!important;top:29%!important;bottom:auto!important;
     transform:translateY(-50%) rotate(-5deg)!important
   }
 }
