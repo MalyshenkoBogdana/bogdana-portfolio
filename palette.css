@@ -2290,3 +2290,13 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     transform:translateX(-clamp(16px,1.3vw,22px)) rotate(-.15deg)!important
   }
 }
+
+
+/* Fine tune the Fashion & Objects desktop diagonal: bring the lower bag closer and right. */
+@media(min-width:701px){
+  #exploration-groups .work-grid[data-layout="fashion"] .work-item:nth-child(3){
+    margin-top:clamp(-410px,-28vw,-310px)!important;
+    left:clamp(-12px,-.8vw,-8px)!important;
+    transform:translateX(0) rotate(-.15deg)!important
+  }
+}
