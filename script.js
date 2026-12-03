@@ -119,11 +119,52 @@ document.querySelectorAll('.project').forEach(project=>{
     const dot=document.createElement('button');dot.type='button';dot.setAttribute('aria-label',`Go to slide ${index+1}: ${label}`);dot.innerHTML='<span></span>';dot.addEventListener('click',()=>show(index));progress.append(dot);
   });
   const dots=[...progress.querySelectorAll('button')];
-  function show(index){active=(index+slides.length)%slides.length;slideElements.forEach((el,i)=>{let d=(i-active+slides.length)%slides.length;if(d>slides.length/2)d-=slides.length;const wrapped=Math.abs(d)>1;el.classList.toggle('is-active',i===active);el.dataset.offset=wrapped?'far':String(d);el.setAttribute('aria-hidden',String(wrapped));if(i!==active)el.querySelector('video')?.pause()});dots.forEach((dot,i)=>{if(i===active)dot.setAttribute('aria-current','true');else dot.removeAttribute('aria-current')});}
+  const isJewelry=id==='jewelry';
+  let trackPosition=1;
+  if(isJewelry&&slideElements.length>1){
+    const headClone=slideElements[slideElements.length-1].cloneNode(true);
+    const tailClone=slideElements[0].cloneNode(true);
+    [headClone,tailClone].forEach(clone=>{clone.classList.add('is-loop-clone');clone.setAttribute('aria-hidden','true');clone.querySelectorAll('button,[tabindex]').forEach(el=>el.setAttribute('tabindex','-1'));clone.querySelectorAll('video').forEach(video=>{video.pause();video.preload='none'})});
+    track.prepend(headClone);track.append(tailClone);
+  }
+  function updateActive(){
+    slideElements.forEach((el,i)=>{
+      let d=(i-active+slides.length)%slides.length;if(d>slides.length/2)d-=slides.length;
+      const wrapped=Math.abs(d)>1;el.classList.toggle('is-active',i===active);el.dataset.offset=wrapped?'far':String(d);el.setAttribute('aria-hidden',String(wrapped));
+      if(i!==active)el.querySelector('video')?.pause()
+    });
+    dots.forEach((dot,i)=>{if(i===active)dot.setAttribute('aria-current','true');else dot.removeAttribute('aria-current')});
+  }
+  function positionTrack(position,animate=true){
+    trackPosition=position;track.style.transition=animate?'':'none';
+    const target=track.children[position];if(!target)return;
+    const shift=carousel.clientWidth/2-(target.offsetLeft+target.offsetWidth/2);
+    track.style.transform=`translate3d(${shift}px,0,0)`;
+    if(!animate){track.getBoundingClientRect();track.style.transition=''}
+  }
+  function show(index,animate=true){
+    const previous=active,next=(index+slides.length)%slides.length;
+    if(isJewelry&&slideElements.length>1){
+      const forward=(next===0&&(index===slides.length||previous===slides.length-1));
+      const backward=(next===slides.length-1&&(index===-1||previous===0));
+      active=next;updateActive();
+      positionTrack(forward?slides.length+1:backward?0:next+1,animate);
+      return;
+    }
+    active=next;updateActive();
+  }
+  if(isJewelry&&slideElements.length>1){
+    track.addEventListener('transitionend',event=>{
+      if(event.target!==track||event.propertyName!=='transform')return;
+      if(trackPosition===0)positionTrack(slides.length,false);
+      else if(trackPosition===slides.length+1)positionTrack(1,false);
+    });
+    window.addEventListener('resize',()=>positionTrack(active+1,false));
+  }
   project.querySelector('.prev').addEventListener('click',()=>show(active-1));project.querySelector('.next').addEventListener('click',()=>show(active+1));
   carousel.addEventListener('keydown',event=>{if(event.key==='ArrowLeft'){event.preventDefault();show(active-1)}if(event.key==='ArrowRight'){event.preventDefault();show(active+1)}});
   let startX=0,startY=0;carousel.addEventListener('pointerdown',event=>{if(event.target.closest('button'))return;startX=event.clientX;startY=event.clientY});carousel.addEventListener('pointerup',event=>{if(!startX)return;const dx=event.clientX-startX,dy=event.clientY-startY;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3)show(active+(dx<0?1:-1));startX=0;startY=0});
-  show(0);carousels.push({show});
+  show(0,false);carousels.push({show});
 });
 const gallery=document.querySelector('#exploration-groups');
 explorationData.forEach((group,index)=>{
