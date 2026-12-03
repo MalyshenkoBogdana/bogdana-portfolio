@@ -2139,3 +2139,54 @@ html[lang="uk"] .explore-group[data-group="beauty"] .group-head::after{content:"
 html[lang="uk"] .explore-group[data-group="fashion"] .group-head::after{content:"ОБ’ЄКТ   /   ФОРМА   /   РУХ   /   02"}
 html[lang="uk"] .explore-group[data-group="surreal"] .group-head::after{content:"ТВОРЧИЙ ПОШУК   /   03"}
 html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,html[lang="uk"] .explore-group[data-group="beauty"] .work-grid::after{content:"БЛИСК"}
+
+
+/* SURREAL & PLAYFUL — tighter desktop editorial collage, with a quieter backdrop. */
+@media(min-width:1000px){
+  #exploration-groups .explore-group[data-group="surreal"]::before{
+    background:
+      radial-gradient(ellipse 21% 10% at 36% 27%,rgba(241,111,88,.24),transparent 74%),
+      radial-gradient(ellipse 19% 10% at 64% 54%,rgba(37,185,176,.22),transparent 74%),
+      radial-gradient(ellipse 13% 8% at 82% 25%,rgba(217,239,85,.28),transparent 72%);
+    filter:blur(19px);opacity:.72
+  }
+  #exploration-groups .work-grid[data-layout="surreal"]{
+    grid-template-rows:auto auto!important;
+    row-gap:clamp(8px,.9vw,13px)!important;
+    column-gap:clamp(12px,1.6vw,21px)!important;
+    padding:4px 0 16px!important
+  }
+  /* Cake remains the anchor at upper left. */
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(1){
+    grid-column:1 / span 5!important;grid-row:1!important;
+    margin-top:24px!important
+  }
+  /* Dragon video sits opposite the cake, pulled toward the center and aligned to the top row. */
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(3){
+    grid-column:8 / span 5!important;grid-row:1!important;
+    margin-top:clamp(4px,.7vw,10px)!important;
+    left:clamp(-44px,-3vw,-20px)!important;
+    transform:rotate(-.45deg)!important
+  }
+  /* Cocktail and hotel move inward, with a lighter stagger beneath the main pair. */
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(4){
+    grid-column:1 / span 8!important;grid-row:2!important;
+    margin-top:clamp(20px,2.2vw,32px)!important;
+    left:clamp(18px,2.1vw,30px)!important;
+    transform:rotate(-.8deg)!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(2){
+    grid-column:4 / span 9!important;grid-row:2!important;
+    margin-top:clamp(4px,.6vw,9px)!important;
+    left:clamp(-40px,-2.8vw,-18px)!important;
+    transform:rotate(.45deg)!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"]::before{
+    left:57%;top:8%;width:42px;height:42px;opacity:.58
+  }
+  #exploration-groups .work-grid[data-layout="surreal"]::after{
+    right:7%;bottom:8%;width:58px;height:34px;
+    border:1px solid rgba(241,111,88,.44);border-radius:48% 52% 44% 56%;
+    transform:rotate(-14deg)
+  }
+}
