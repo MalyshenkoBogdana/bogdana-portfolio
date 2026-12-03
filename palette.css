@@ -2053,3 +2053,10 @@
 .site-footer .copyright{position:absolute;right:5vw;bottom:12px;margin:0;align-self:auto}
 @media(max-width:700px){.site-footer{padding-bottom:34px}.site-footer .copyright{right:6vw;bottom:10px}}
 .portfolio-image:focus:not(:focus-visible),.portfolio-video:focus:not(:focus-visible){outline:0!important;box-shadow:none!important}
+
+
+@media(min-width:701px){
+  #exploration-groups .explore-group[data-group="fashion"] .work-grid[data-layout="fashion"] .work-item.video-work:nth-child(1){
+    transform:scale(.94) rotate(-.5deg)!important;transform-origin:center
+  }
+}
