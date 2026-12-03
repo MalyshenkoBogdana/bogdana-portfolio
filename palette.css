@@ -2060,3 +2060,5 @@
     transform:scale(.94) rotate(-.5deg)!important;transform-origin:center
   }
 }
+
+@media(max-width:700px){#creative-explorations .work-grid[data-layout="beauty"]::after{top:-3px!important}}
