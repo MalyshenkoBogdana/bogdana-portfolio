@@ -2016,3 +2016,15 @@
     margin:14px 0 0 auto;font-size:17px;line-height:1.2
   }
 }
+
+
+/* Jewelry carousel: give the movie a more prominent, ready-to-focus frame. */
+#selected-projects .project-jewelry .carousel-track{transition-duration:.42s}
+#selected-projects .project-jewelry .slide[data-label="Video"]{
+  flex-basis:clamp(340px,38vw,520px);width:clamp(340px,38vw,520px);height:86%;aspect-ratio:1/1
+}
+@media(max-width:700px){
+  #selected-projects .project-jewelry .slide[data-label="Video"]{
+    flex-basis:clamp(260px,80vw,340px);width:clamp(260px,80vw,340px);height:86%;aspect-ratio:1/1
+  }
+}
