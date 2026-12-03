@@ -85,7 +85,7 @@ function openImage(image){lightboxTrigger=image;lightboxVideo.pause();lightboxVi
 function openVideo(video){lightboxTrigger=video;lightboxVideo.controls=true;lightboxImage.hidden=true;lightboxVideo.hidden=false;lightboxVideo.src=video.currentSrc||video.querySelector('source')?.src||'';lightboxVideo.poster=video.poster||'';lightbox.showModal();lightboxVideo.play().catch(()=>{})}
 lightboxClose.addEventListener('click',()=>lightbox.close());
 lightbox.addEventListener('click',event=>{if(event.target===lightbox)lightbox.close()});
-lightbox.addEventListener('close',()=>{lightboxImage.removeAttribute('src');lightboxVideo.pause();lightboxVideo.removeAttribute('src');lightboxVideo.load();lightboxVideo.controls=true;lightboxTrigger?.focus({preventScroll:true});lightboxTrigger=null});
+lightbox.addEventListener('close',()=>{lightboxImage.removeAttribute('src');lightboxVideo.pause();lightboxVideo.removeAttribute('src');lightboxVideo.load();lightboxVideo.controls=true;const trigger=lightboxTrigger;if(trigger){trigger.classList.add('lightbox-return-focus');trigger.addEventListener('blur',()=>trigger.classList.remove('lightbox-return-focus'),{once:true});trigger.focus({preventScroll:true})}lightboxTrigger=null});
 function makePlaceholder(title,kind,bg){
   const box=document.createElement('div');box.className='asset-placeholder';box.style.setProperty('--slot',bg);
   const copy=document.createElement('div');copy.className='placeholder-copy';
@@ -118,7 +118,7 @@ function makeMedia(title,kind,bg,key){
     toggle.addEventListener('click',()=>{if(video.paused){if(video.currentTime>=video.duration-.2)video.currentTime=0;video.play().catch(()=>updateToggle())}else video.pause()});
     frame.append(video,toggle);return frame;
   }
-  const image=document.createElement('img');image.className='portfolio-image';image.src=source;image.alt=title;image.loading=(key.startsWith('jewelry|')||key==='fashion|HERO / Model + Outfit')?'eager':'lazy';image.fetchPriority=key.startsWith('jewelry|')||key==='fashion|HERO / Model + Outfit'?'high':'auto';image.decoding='async';image.tabIndex=0;image.setAttribute('role','button');image.setAttribute('aria-label',`${title} — open full-size image`);image.addEventListener('click',()=>openImage(image));image.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();const slide=image.closest('.slide');if(slide&&!slide.classList.contains('is-active'))slide.click();else openImage(image)}});return image;
+  const image=document.createElement('img');image.className='portfolio-image';image.src=source;image.alt=title;image.loading=(key.startsWith('jewelry|')||key==='fashion|HERO / Model + Outfit')?'eager':'lazy';image.fetchPriority=key.startsWith('jewelry|')||key==='fashion|HERO / Model + Outfit'?'high':'auto';image.decoding=key.startsWith('jewelry|')?'sync':'async';if(key.startsWith('jewelry|'))image.decode().catch(()=>{});image.tabIndex=0;image.setAttribute('role','button');image.setAttribute('aria-label',`${title} — open full-size image`);image.addEventListener('click',()=>openImage(image));image.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();const slide=image.closest('.slide');if(slide&&!slide.classList.contains('is-active'))slide.click();else openImage(image)}});return image;
 }
 const carousels=[];
 document.querySelectorAll('.project').forEach(project=>{
