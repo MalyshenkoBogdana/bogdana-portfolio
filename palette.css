@@ -2214,3 +2214,30 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     left:clamp(-38px,-2.6vw,-18px)!important
   }
 }
+
+
+/* SURREAL & PLAYFUL — finish the right-hand rhythm and turn the cake toward center. */
+@media(min-width:1000px){
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(1){
+    transform:rotate(1.25deg)!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(1)::before{
+    inset:-12% -13% -11% -10%;
+    background:
+      linear-gradient(132deg,transparent 0 13%,rgba(241,111,88,.72) 13.5% 23%,transparent 23.5%),
+      linear-gradient(22deg,transparent 0 57%,rgba(217,239,85,.76) 57.5% 66%,transparent 66.5%),
+      radial-gradient(ellipse at 82% 22%,rgba(37,185,176,.58) 0 12%,transparent 12.7%);
+    clip-path:polygon(6% 18%,29% 8%,45% 0,64% 12%,91% 5%,100% 28%,91% 48%,100% 69%,80% 82%,59% 78%,39% 100%,21% 88%,0 94%,9% 68%,0 45%);
+    transform:rotate(-2deg);opacity:.82
+  }
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(1)::after{
+    content:"";position:absolute;z-index:0;pointer-events:none;
+    width:38%;height:9%;right:-15%;top:12%;
+    background:rgba(40,85,245,.48);
+    clip-path:polygon(0 40%,18% 25%,39% 44%,61% 17%,82% 31%,100% 20%,96% 72%,75% 85%,54% 63%,31% 89%,12% 68%);
+    transform:rotate(-13deg)
+  }
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(2){
+    margin-top:clamp(12px,1.2vw,18px)!important
+  }
+}
