@@ -2190,3 +2190,27 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     transform:rotate(-14deg)
   }
 }
+
+
+/* Desktop balance pass: preserve the collage while correcting scale and overlap. */
+@media(min-width:1000px){
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(1){
+    width:92%!important;grid-column:1 / span 5!important;grid-row:1!important;
+    margin-top:0!important;left:0!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(3){
+    width:82%!important;grid-column:8 / span 5!important;grid-row:1!important;
+    margin-top:clamp(4px,.7vw,10px)!important;
+    left:clamp(-44px,-3vw,-20px)!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(4){
+    width:86%!important;grid-column:1 / span 5!important;grid-row:2!important;
+    margin-top:clamp(-22px,-1.5vw,-12px)!important;
+    left:clamp(20px,2.2vw,32px)!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(2){
+    width:82%!important;grid-column:7 / span 5!important;grid-row:2!important;
+    margin-top:clamp(-10px,-.7vw,-5px)!important;
+    left:clamp(-38px,-2.6vw,-18px)!important
+  }
+}
