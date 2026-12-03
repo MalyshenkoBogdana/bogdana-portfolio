@@ -2271,3 +2271,22 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     transform:translateX(-clamp(28px,2.5vw,40px)) rotate(-.15deg)!important
   }
 }
+
+
+/* FASHION & OBJECTS — enlarge the desktop artworks and tighten their diagonal flow. */
+@media(min-width:701px){
+  #exploration-groups .work-grid[data-layout="fashion"] .work-item.video-work:nth-child(1){
+    width:116%!important;
+    transform:scale(.98) rotate(-.5deg)!important
+  }
+  #exploration-groups .work-grid[data-layout="fashion"] .work-item:nth-child(2){
+    width:108%!important;
+    transform:translateX(-clamp(40px,3vw,50px)) rotate(.35deg)!important
+  }
+  #exploration-groups .work-grid[data-layout="fashion"] .work-item:nth-child(3){
+    width:108%!important;
+    margin-top:clamp(-358px,-25vw,-268px)!important;
+    left:clamp(-28px,-1.8vw,-18px)!important;
+    transform:translateX(-clamp(16px,1.3vw,22px)) rotate(-.15deg)!important
+  }
+}
