@@ -2134,7 +2134,7 @@
 
 
 /* Ukrainian-only labels for decorative portfolio annotations. */
-html[lang="uk"] .explore-intro::after{content:"AI-АРТДИРЕКШН   /   ВІЗУАЛЬНІ ЕКСПЕРИМЕНТИ"}
+html[lang="uk"] .explore-intro::after{content:"AI-КРЕАТИВ   /   ВІЗУАЛЬНІ ЕКСПЕРИМЕНТИ"}
 html[lang="uk"] .explore-group[data-group="beauty"] .group-head::after{content:"ВІЗУАЛЬНИЙ ЕКСПЕРИМЕНТ   /   01"}
 html[lang="uk"] .explore-group[data-group="fashion"] .group-head::after{content:"ОБ’ЄКТ   /   ФОРМА   /   РУХ   /   02"}
 html[lang="uk"] .explore-group[data-group="surreal"] .group-head::after{content:"ТВОРЧИЙ ПОШУК   /   03"}
