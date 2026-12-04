@@ -2707,3 +2707,34 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
 #selected-projects .project-jewelry .carousel-track::before{z-index:0}
 #selected-projects .project-jewelry .slide{z-index:1!important}
 #selected-projects .project-jewelry .slide.is-active{z-index:2!important}
+
+
+/* LUXURY JEWELRY — three soft, differently scaled pearl/gold brush fields kept in the carousel background. */
+#selected-projects .project-jewelry .carousel{
+  background:
+    radial-gradient(ellipse 54% 19% at 23% 40%,rgba(183,171,180,.36) 0%,rgba(183,171,180,.25) 49%,transparent 88%),
+    radial-gradient(ellipse 43% 14% at 69% 29%,rgba(222,199,165,.32) 0%,rgba(222,199,165,.21) 47%,transparent 86%),
+    radial-gradient(ellipse 61% 16% at 59% 76%,rgba(191,185,190,.31) 0%,rgba(191,185,190,.2) 50%,transparent 88%),
+    radial-gradient(ellipse 65% 74% at 48% 49%,rgba(221,214,211,.12),transparent 100%)
+}
+#selected-projects .project-jewelry .carousel::before,
+#selected-projects .project-jewelry .carousel::after,
+#selected-projects .project-jewelry .carousel-track::before{display:none!important}
+@media(min-width:701px){
+  #selected-projects .project-jewelry .carousel{
+    background:
+      radial-gradient(ellipse 58% 20% at 23% 39%,rgba(183,171,180,.43) 0%,rgba(183,171,180,.29) 50%,transparent 88%),
+      radial-gradient(ellipse 46% 15% at 70% 28%,rgba(222,199,165,.38) 0%,rgba(222,199,165,.24) 48%,transparent 86%),
+      radial-gradient(ellipse 63% 17% at 60% 77%,rgba(191,185,190,.39) 0%,rgba(191,185,190,.25) 51%,transparent 88%),
+      radial-gradient(ellipse 65% 74% at 48% 49%,rgba(221,214,211,.14),transparent 100%)
+  }
+}
+@media(max-width:700px){
+  #selected-projects .project-jewelry .carousel{
+    background:
+      radial-gradient(ellipse 54% 19% at 23% 40%,rgba(183,171,180,.32) 0%,rgba(183,171,180,.22) 49%,transparent 88%),
+      radial-gradient(ellipse 43% 14% at 69% 29%,rgba(222,199,165,.29) 0%,rgba(222,199,165,.19) 47%,transparent 86%),
+      radial-gradient(ellipse 61% 16% at 59% 76%,rgba(191,185,190,.29) 0%,rgba(191,185,190,.19) 50%,transparent 88%),
+      radial-gradient(ellipse 65% 74% at 48% 49%,rgba(221,214,211,.12),transparent 100%)
+  }
+}
