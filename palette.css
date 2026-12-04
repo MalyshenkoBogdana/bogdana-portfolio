@@ -2398,3 +2398,15 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     radial-gradient(ellipse 26% 30% at 52% 29%,rgba(235,177,126,.32) 0%,rgba(235,177,126,.19) 44%,transparent 80%),
     radial-gradient(ellipse 29% 27% at 61% 77%,rgba(125,43,68,.18) 0%,rgba(125,43,68,.12) 42%,transparent 82%)
 }
+
+
+/* FRAGRANCE CAMPAIGN — restore a restrained rose, peach and turquoise palette for clearer image separation. */
+#selected-projects .project-fragrance .carousel::before{
+  background:
+    radial-gradient(ellipse 35% 39% at 31% 43%,rgba(214,112,139,.42) 0%,rgba(214,112,139,.28) 40%,transparent 78%),
+    radial-gradient(ellipse 29% 31% at 51% 27%,rgba(239,177,132,.4) 0%,rgba(239,177,132,.24) 44%,transparent 80%),
+    radial-gradient(ellipse 34% 37% at 69% 56%,rgba(87,165,157,.38) 0%,rgba(87,165,157,.24) 43%,transparent 79%),
+    radial-gradient(ellipse 29% 27% at 39% 76%,rgba(103,177,167,.27) 0%,rgba(103,177,167,.16) 42%,transparent 82%),
+    radial-gradient(ellipse 25% 24% at 61% 78%,rgba(144,72,91,.16) 0%,rgba(144,72,91,.1) 42%,transparent 82%);
+  filter:blur(28px)
+}
