@@ -2796,3 +2796,16 @@ html,body{max-width:100%;overflow-x:clip}
       radial-gradient(ellipse 42% 15% at 45% 76%,rgba(214,187,137,.32) 0%,rgba(214,187,137,.19) 48%,transparent 89%)
   }
 }
+
+
+/* LUXURY JEWELRY — full-bleed brushwork with no panel edge or frame. */
+#selected-projects .project-jewelry{
+  overflow:visible!important;background:transparent!important;border:0!important;box-shadow:none!important
+}
+#selected-projects .project-jewelry::before{
+  content:""!important;display:block!important;position:absolute!important;z-index:-1!important;
+  left:calc((100% - 100vw)/2)!important;right:auto!important;width:100vw!important;max-width:none!important;
+  top:-100px!important;bottom:-100px!important;height:auto!important;transform:none!important;
+  border:0!important;border-radius:0!important;outline:0!important;box-shadow:none!important;clip-path:none!important;
+  pointer-events:none!important
+}
