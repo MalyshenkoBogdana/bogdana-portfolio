@@ -2765,3 +2765,34 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
       radial-gradient(ellipse 44% 14% at 53% 77%,rgba(191,185,190,.28) 0%,rgba(191,185,190,.18) 50%,transparent 88%)
   }
 }
+
+
+/* Refined accent colors, shared title underline, and page-width safeguards. */
+#creative-explorations .explore-intro h2 i{color:#8f4e72}
+.contact h2 i{color:#b56d43}
+.email-placeholder{color:#516d8b}
+.email-placeholder:hover{color:#334e70}
+.project-jewelry .project-meta h3::after{
+  left:-.06em;right:-.1em;bottom:.04em;height:.31em;
+  clip-path:none!important;transform:rotate(-1.4deg);
+  background-image:linear-gradient(100deg,#aaa9aa 0%,#f4f1ed 20%,#c2c0c0 43%,#eeece8 64%,#aaa9a8 82%,#f7f5f1 100%)!important;
+  box-shadow:none
+}
+html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,
+html[lang="uk"] .explore-group[data-group="beauty"] .work-grid::after{content:"GLOSS"!important}
+html,body{max-width:100%;overflow-x:clip}
+@supports not (overflow:clip){html,body{overflow-x:hidden}}
+#selected-projects .project-jewelry::before{
+  background:
+    radial-gradient(ellipse 39% 15% at 22% 31%,rgba(200,169,111,.49) 0%,rgba(200,169,111,.3) 47%,transparent 89%),
+    radial-gradient(ellipse 35% 14% at 76% 48%,rgba(177,179,183,.42) 0%,rgba(177,179,183,.25) 49%,transparent 89%),
+    radial-gradient(ellipse 42% 15% at 43% 76%,rgba(214,187,137,.38) 0%,rgba(214,187,137,.22) 48%,transparent 89%)
+}
+@media(max-width:700px){
+  #selected-projects .project-jewelry::before{
+    background:
+      radial-gradient(ellipse 40% 15% at 21% 31%,rgba(200,169,111,.4) 0%,rgba(200,169,111,.24) 47%,transparent 89%),
+      radial-gradient(ellipse 35% 14% at 78% 48%,rgba(177,179,183,.35) 0%,rgba(177,179,183,.21) 49%,transparent 89%),
+      radial-gradient(ellipse 42% 15% at 45% 76%,rgba(214,187,137,.32) 0%,rgba(214,187,137,.19) 48%,transparent 89%)
+  }
+}
