@@ -2738,3 +2738,30 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
       radial-gradient(ellipse 65% 74% at 48% 49%,rgba(221,214,211,.12),transparent 100%)
   }
 }
+
+
+/* LUXURY JEWELRY — let the three pearl and white-gold brush fields span the full project section. */
+#selected-projects .project-jewelry{
+  position:relative;isolation:isolate
+}
+#selected-projects .project-jewelry::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:100vw;height:calc(100% + 180px);left:50%;top:-90px;transform:translateX(-50%);
+  background:
+    radial-gradient(ellipse 35% 15% at 21% 30%,rgba(183,171,180,.37) 0%,rgba(183,171,180,.24) 48%,transparent 88%),
+    radial-gradient(ellipse 29% 12% at 73% 47%,rgba(222,199,165,.32) 0%,rgba(222,199,165,.2) 47%,transparent 86%),
+    radial-gradient(ellipse 40% 14% at 56% 76%,rgba(191,185,190,.34) 0%,rgba(191,185,190,.21) 50%,transparent 88%)
+}
+#selected-projects .project-jewelry .carousel{background:transparent!important}
+#selected-projects .project-jewelry .carousel::before,
+#selected-projects .project-jewelry .carousel::after,
+#selected-projects .project-jewelry .carousel-track::before{display:none!important}
+@media(max-width:700px){
+  #selected-projects .project-jewelry::before{
+    width:100vw;height:calc(100% + 110px);top:-55px;
+    background:
+      radial-gradient(ellipse 38% 15% at 18% 30%,rgba(183,171,180,.3) 0%,rgba(183,171,180,.2) 48%,transparent 88%),
+      radial-gradient(ellipse 30% 12% at 77% 48%,rgba(222,199,165,.27) 0%,rgba(222,199,165,.17) 47%,transparent 86%),
+      radial-gradient(ellipse 44% 14% at 53% 77%,rgba(191,185,190,.28) 0%,rgba(191,185,190,.18) 50%,transparent 88%)
+  }
+}
