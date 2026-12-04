@@ -2809,3 +2809,8 @@ html,body{max-width:100%;overflow-x:clip}
   border:0!important;border-radius:0!important;outline:0!important;box-shadow:none!important;clip-path:none!important;
   pointer-events:none!important
 }
+
+/* Footer contact accents. */
+.contact .contact-project{color:#b64968}
+.contact .email-placeholder{color:#6c4d78}
+.contact .email-placeholder:hover{color:#4f3659}
