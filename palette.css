@@ -2888,3 +2888,42 @@ html,body{max-width:100%;overflow-x:clip}
   line-height:1;vertical-align:.015em;
   margin-inline:.055em
 }
+
+
+/* FASHION & OBJECTS — quiet couture palette, no grid, fine atelier lines. */
+#exploration-groups .explore-group[data-group="fashion"]::before{
+  z-index:0;inset:-5% -4%;opacity:.88;filter:blur(22px);
+  background:
+    radial-gradient(ellipse 34% 24% at 18% 23%,rgba(190,166,127,.23),transparent 78%),
+    radial-gradient(ellipse 38% 28% at 77% 35%,rgba(151,145,157,.18),transparent 79%),
+    radial-gradient(ellipse 42% 26% at 49% 79%,rgba(218,204,183,.32),transparent 80%),
+    radial-gradient(ellipse 30% 20% at 84% 82%,rgba(119,125,139,.14),transparent 78%)
+}
+#exploration-groups .work-grid[data-layout="fashion"]{
+  background-color:transparent!important;
+  background-image:
+    linear-gradient(114deg,transparent 0 12%,rgba(166,139,97,.36) 12.04% 12.12%,transparent 12.2% 100%),
+    linear-gradient(28deg,transparent 0 29%,rgba(130,126,133,.3) 29.04% 29.12%,transparent 29.2% 100%),
+    linear-gradient(151deg,transparent 0 47%,rgba(183,157,113,.3) 47.04% 47.12%,transparent 47.2% 100%),
+    linear-gradient(72deg,transparent 0 68%,rgba(139,136,143,.26) 68.04% 68.12%,transparent 68.2% 100%),
+    linear-gradient(166deg,transparent 0 84%,rgba(170,147,108,.32) 84.04% 84.12%,transparent 84.2% 100%)!important;
+  background-size:100% 100%!important;background-position:center!important;
+  background-repeat:no-repeat!important;
+  -webkit-mask-image:none!important;mask-image:none!important
+}
+@media(max-width:700px){
+  #exploration-groups .explore-group[data-group="fashion"]::before{
+    inset:-3% -4%;opacity:.72;filter:blur(17px);
+    background:
+      radial-gradient(ellipse 38% 24% at 20% 23%,rgba(190,166,127,.19),transparent 78%),
+      radial-gradient(ellipse 38% 28% at 77% 35%,rgba(151,145,157,.15),transparent 79%),
+      radial-gradient(ellipse 42% 26% at 49% 79%,rgba(218,204,183,.24),transparent 80%)
+  }
+  #exploration-groups .work-grid[data-layout="fashion"]{
+    background-image:
+      linear-gradient(114deg,transparent 0 12%,rgba(166,139,97,.3) 12.04% 12.12%,transparent 12.2% 100%),
+      linear-gradient(28deg,transparent 0 29%,rgba(130,126,133,.25) 29.04% 29.12%,transparent 29.2% 100%),
+      linear-gradient(151deg,transparent 0 47%,rgba(183,157,113,.25) 47.04% 47.12%,transparent 47.2% 100%),
+      linear-gradient(72deg,transparent 0 68%,rgba(139,136,143,.22) 68.04% 68.12%,transparent 68.2% 100%)!important
+  }
+}
