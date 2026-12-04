@@ -2568,3 +2568,22 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     filter:blur(17px)
   }
 }
+
+
+/* LUXURY JEWELRY — broader pearl-silver and white-gold brushstrokes behind the filmstrip. */
+#selected-projects .project-jewelry .carousel::before{
+  display:block!important;content:"";position:absolute;z-index:-1;pointer-events:none;
+  inset:-13% -10%;
+  background:
+    radial-gradient(ellipse 54% 14% at 25% 29%,rgba(173,174,174,.42),transparent 83%),
+    radial-gradient(ellipse 46% 12% at 73% 43%,rgba(205,187,153,.38),transparent 83%),
+    radial-gradient(ellipse 57% 15% at 42% 68%,rgba(188,188,183,.36),transparent 84%),
+    radial-gradient(ellipse 43% 11% at 79% 77%,rgba(220,205,177,.32),transparent 84%),
+    radial-gradient(ellipse 38% 10% at 20% 86%,rgba(213,213,209,.3),transparent 82%);
+  filter:blur(25px);transform:rotate(-6deg);opacity:.96
+}
+@media(max-width:700px){
+  #selected-projects .project-jewelry .carousel::before{
+    inset:-7% -12%;filter:blur(20px);transform:rotate(-5deg)
+  }
+}
