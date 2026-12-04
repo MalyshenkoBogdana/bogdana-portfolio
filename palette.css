@@ -2927,3 +2927,24 @@ html,body{max-width:100%;overflow-x:clip}
       linear-gradient(72deg,transparent 0 68%,rgba(139,136,143,.22) 68.04% 68.12%,transparent 68.2% 100%)!important
   }
 }
+
+
+/* FASHION & OBJECTS — richer desktop color, still soft and editorial. */
+@media(min-width:1000px){
+  #exploration-groups .explore-group[data-group="fashion"]::before{
+    inset:-8% -6%;opacity:1;filter:blur(18px);
+    background:
+      radial-gradient(ellipse 43% 31% at 17% 24%,rgba(190,151,91,.4),transparent 78%),
+      radial-gradient(ellipse 39% 28% at 78% 27%,rgba(165,113,120,.3),transparent 78%),
+      radial-gradient(ellipse 47% 30% at 54% 76%,rgba(143,151,166,.34),transparent 80%),
+      radial-gradient(ellipse 32% 24% at 91% 79%,rgba(204,177,137,.28),transparent 77%);
+  }
+  #exploration-groups .work-grid[data-layout="fashion"]{
+    background-image:
+      linear-gradient(114deg,transparent 0 12%,rgba(154,119,67,.58) 12.04% 12.12%,transparent 12.2% 100%),
+      linear-gradient(28deg,transparent 0 29%,rgba(111,108,119,.46) 29.04% 29.12%,transparent 29.2% 100%),
+      linear-gradient(151deg,transparent 0 47%,rgba(169,137,88,.5) 47.04% 47.12%,transparent 47.2% 100%),
+      linear-gradient(72deg,transparent 0 68%,rgba(113,121,139,.44) 68.04% 68.12%,transparent 68.2% 100%),
+      linear-gradient(166deg,transparent 0 84%,rgba(154,129,87,.5) 84.04% 84.12%,transparent 84.2% 100%)!important;
+  }
+}
