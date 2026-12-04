@@ -2346,3 +2346,26 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     filter:blur(25px)
   }
 }
+
+
+/* FRAGRANCE CAMPAIGN — vivid, asymmetrical scent-cloud with edges that dissolve before the carousel sides. */
+#selected-projects .project-fragrance .carousel::before{
+  width:160%;height:178%;left:-30%;top:-39%;
+  border-radius:35% 65% 58% 42% / 42% 31% 69% 58%;
+  background:
+    radial-gradient(ellipse 39% 35% at 28% 43%,rgba(220,107,128,.63),transparent 78%),
+    radial-gradient(ellipse 35% 31% at 70% 56%,rgba(176,82,104,.49),transparent 78%),
+    radial-gradient(ellipse 30% 27% at 49% 29%,rgba(235,177,126,.58),transparent 82%),
+    radial-gradient(ellipse 31% 28% at 62% 76%,rgba(125,43,68,.34),transparent 82%);
+  -webkit-mask-image:radial-gradient(ellipse 34% 43% at 48% 51%,#000 28%,rgba(0,0,0,.88) 57%,rgba(0,0,0,.35) 79%,transparent 100%);
+  mask-image:radial-gradient(ellipse 34% 43% at 48% 51%,#000 28%,rgba(0,0,0,.88) 57%,rgba(0,0,0,.35) 79%,transparent 100%);
+  filter:blur(25px);transform:rotate(-12deg)
+}
+@media(max-width:700px){
+  #selected-projects .project-fragrance .carousel::before{
+    width:158%;height:166%;left:-29%;top:-33%;
+    -webkit-mask-image:radial-gradient(ellipse 34% 43% at 48% 51%,#000 26%,rgba(0,0,0,.88) 56%,rgba(0,0,0,.32) 78%,transparent 100%);
+    mask-image:radial-gradient(ellipse 34% 43% at 48% 51%,#000 26%,rgba(0,0,0,.88) 56%,rgba(0,0,0,.32) 78%,transparent 100%);
+    filter:blur(23px)
+  }
+}
