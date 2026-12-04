@@ -2516,3 +2516,33 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
   }
   #selected-projects .project-fragrance .carousel::after{opacity:.62;filter:blur(2px)}
 }
+
+
+/* FRAGRANCE CAMPAIGN — complete, softly defined blossoms kept clear of the clipped edges. */
+#selected-projects .project-fragrance .carousel::after{
+  inset:0;left:0;right:0;top:0;bottom:0;width:auto;height:auto;
+  background:
+    /* upper-left six-petal blossom */
+    radial-gradient(ellipse clamp(7px,1.05vw,12px) clamp(12px,1.8vw,20px) at 14% 12%,rgba(198,148,155,.38) 0 66%,transparent 82%),
+    radial-gradient(ellipse clamp(7px,1.05vw,12px) clamp(12px,1.8vw,20px) at 20% 17%,rgba(214,168,158,.34) 0 66%,transparent 82%),
+    radial-gradient(ellipse clamp(7px,1.05vw,12px) clamp(12px,1.8vw,20px) at 20% 25%,rgba(198,148,155,.34) 0 66%,transparent 82%),
+    radial-gradient(ellipse clamp(7px,1.05vw,12px) clamp(12px,1.8vw,20px) at 14% 30%,rgba(222,179,160,.34) 0 66%,transparent 82%),
+    radial-gradient(ellipse clamp(7px,1.05vw,12px) clamp(12px,1.8vw,20px) at 8% 25%,rgba(204,155,158,.34) 0 66%,transparent 82%),
+    radial-gradient(ellipse clamp(7px,1.05vw,12px) clamp(12px,1.8vw,20px) at 8% 17%,rgba(216,170,160,.34) 0 66%,transparent 82%),
+    radial-gradient(circle clamp(3px,.4vw,5px) at 14% 21%,rgba(177,145,111,.48) 0 72%,transparent 100%),
+    /* lower-right six-petal blossom */
+    radial-gradient(ellipse clamp(6px,.9vw,10px) clamp(10px,1.5vw,17px) at 86% 69%,rgba(198,148,155,.32) 0 66%,transparent 82%),
+    radial-gradient(ellipse clamp(6px,.9vw,10px) clamp(10px,1.5vw,17px) at 91% 73%,rgba(214,168,158,.29) 0 66%,transparent 82%),
+    radial-gradient(ellipse clamp(6px,.9vw,10px) clamp(10px,1.5vw,17px) at 91% 80%,rgba(198,148,155,.29) 0 66%,transparent 82%),
+    radial-gradient(ellipse clamp(6px,.9vw,10px) clamp(10px,1.5vw,17px) at 86% 84%,rgba(222,179,160,.29) 0 66%,transparent 82%),
+    radial-gradient(ellipse clamp(6px,.9vw,10px) clamp(10px,1.5vw,17px) at 81% 80%,rgba(204,155,158,.29) 0 66%,transparent 82%),
+    radial-gradient(ellipse clamp(6px,.9vw,10px) clamp(10px,1.5vw,17px) at 81% 73%,rgba(216,170,160,.29) 0 66%,transparent 82%),
+    radial-gradient(circle clamp(2px,.32vw,4px) at 86% 77%,rgba(177,145,111,.4) 0 72%,transparent 100%),
+    /* two faint, separate botanical brush traces */
+    radial-gradient(ellipse 22% 3% at 79% 34%,rgba(127,166,157,.15),transparent 86%),
+    radial-gradient(ellipse 20% 3% at 21% 69%,rgba(213,157,157,.14),transparent 86%);
+  opacity:.78;filter:blur(.6px);transform:none
+}
+@media(max-width:700px){
+  #selected-projects .project-fragrance .carousel::after{opacity:.64;filter:blur(.5px)}
+}
