@@ -3068,3 +3068,12 @@ html,body{max-width:100%;overflow-x:clip}
     transform:rotate(-8deg)!important;opacity:.94!important
   }
 }
+
+
+/* Video edge cleanup — remove stray encoded pixels consistently in cards and lightbox. */
+.video-frame{overflow:hidden!important}
+.video-frame>.portfolio-video,
+.lightbox-video{
+  border:0!important;outline:0!important;box-shadow:none!important;border-radius:0!important;
+  transform-origin:center!important;scale:1.012
+}
