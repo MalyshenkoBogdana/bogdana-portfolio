@@ -2814,3 +2814,12 @@ html,body{max-width:100%;overflow-x:clip}
 .contact .contact-project{color:#b64968}
 .contact .email-placeholder{color:#6c4d78}
 .contact .email-placeholder:hover{color:#4f3659}
+
+
+/* Use the portfolio heading face for every category ampersand. */
+.ampersand{
+  font-family:'Space Grotesk',Arial,sans-serif!important;
+  font-style:normal!important;font-weight:500!important;
+  letter-spacing:-.035em!important;line-height:1;
+  margin-inline:.055em;vertical-align:.015em
+}
