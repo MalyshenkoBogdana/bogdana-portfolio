@@ -2546,3 +2546,25 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
 @media(max-width:700px){
   #selected-projects .project-fragrance .carousel::after{opacity:.64;filter:blur(.5px)}
 }
+
+
+/* FRAGRANCE CAMPAIGN — broad panel with two diagonal corner cuts, slightly richer vertical color blend. */
+#selected-projects .project-fragrance .carousel::before{
+  width:116%;height:118%;left:-8%;top:-9%;
+  clip-path:polygon(12% 0,100% 0,100% 87%,87% 100%,0 100%,0 13%);
+  border-radius:0;
+  background:
+    radial-gradient(ellipse 47% 30% at 38% 15%,rgba(199,126,145,.36),transparent 82%),
+    radial-gradient(ellipse 45% 32% at 61% 48%,rgba(222,164,137,.31),transparent 84%),
+    radial-gradient(ellipse 48% 32% at 52% 86%,rgba(99,158,153,.32),transparent 83%),
+    linear-gradient(180deg,rgba(200,132,150,.22) 0%,rgba(224,174,145,.2) 49%,rgba(100,162,157,.23) 100%);
+  filter:blur(22px);transform:rotate(-3deg)
+}
+#selected-projects .project-fragrance .carousel::after{display:none!important}
+@media(max-width:700px){
+  #selected-projects .project-fragrance .carousel::before{
+    width:112%;height:112%;left:-6%;top:-6%;
+    clip-path:polygon(14% 0,100% 0,100% 85%,85% 100%,0 100%,0 15%);
+    filter:blur(17px)
+  }
+}
