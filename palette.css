@@ -2369,3 +2369,22 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     filter:blur(23px)
   }
 }
+
+
+/* FRAGRANCE CAMPAIGN — overlapping feathered color blooms; no clipped mask edge. */
+#selected-projects .project-fragrance .carousel::before{
+  width:200%;height:196%;left:-50%;top:-48%;
+  border-radius:42% 58% 61% 39% / 40% 58% 42% 60%;
+  background:
+    radial-gradient(ellipse 34% 39% at 34% 43%,rgba(220,107,128,.62) 0%,rgba(220,107,128,.42) 38%,transparent 78%),
+    radial-gradient(ellipse 31% 36% at 67% 58%,rgba(176,82,104,.49) 0%,rgba(176,82,104,.32) 42%,transparent 79%),
+    radial-gradient(ellipse 26% 30% at 52% 29%,rgba(235,177,126,.54) 0%,rgba(235,177,126,.3) 44%,transparent 80%),
+    radial-gradient(ellipse 29% 27% at 61% 77%,rgba(125,43,68,.32) 0%,rgba(125,43,68,.2) 42%,transparent 82%);
+  -webkit-mask-image:none;mask-image:none;
+  filter:blur(30px);transform:rotate(-12deg)
+}
+@media(max-width:700px){
+  #selected-projects .project-fragrance .carousel::before{
+    width:200%;height:184%;left:-50%;top:-42%;filter:blur(25px)
+  }
+}
