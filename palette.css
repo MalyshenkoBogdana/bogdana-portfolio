@@ -2698,3 +2698,12 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
   }
   #selected-projects .project-jewelry .carousel-track::before{filter:blur(3px);opacity:.76}
 }
+
+
+/* LUXURY JEWELRY — keep every decorative stroke and halo behind the carousel artwork. */
+#selected-projects .project-jewelry .carousel{isolation:isolate}
+#selected-projects .project-jewelry .carousel::after{display:none!important}
+#selected-projects .project-jewelry .carousel-track{position:relative;z-index:0;isolation:isolate}
+#selected-projects .project-jewelry .carousel-track::before{z-index:0}
+#selected-projects .project-jewelry .slide{z-index:1!important}
+#selected-projects .project-jewelry .slide.is-active{z-index:2!important}
