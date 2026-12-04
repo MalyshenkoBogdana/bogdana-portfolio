@@ -2614,3 +2614,36 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     filter:blur(9px)
   }
 }
+
+
+/* LUXURY JEWELRY — neutral pearl, polished silver and white-gold tones; stronger desktop brushwork. */
+#selected-projects .project-jewelry .carousel::before{
+  background:
+    radial-gradient(ellipse 55% 15% at 24% 28%,rgba(184,178,180,.42),transparent 84%),
+    radial-gradient(ellipse 46% 13% at 72% 43%,rgba(219,199,174,.34),transparent 84%),
+    radial-gradient(ellipse 58% 16% at 43% 68%,rgba(197,193,192,.38),transparent 85%),
+    radial-gradient(ellipse 43% 12% at 80% 77%,rgba(224,208,184,.29),transparent 84%),
+    radial-gradient(ellipse 36% 11% at 21% 86%,rgba(218,215,214,.31),transparent 83%);
+  filter:blur(24px);opacity:.98
+}
+@media(min-width:701px){
+  #selected-projects .project-jewelry .carousel::before{
+    display:block!important;inset:-18% -13%;
+    background:
+      radial-gradient(ellipse 58% 17% at 23% 28%,rgba(177,168,172,.58),transparent 84%),
+      radial-gradient(ellipse 52% 15% at 71% 39%,rgba(222,196,164,.49),transparent 84%),
+      radial-gradient(ellipse 62% 19% at 43% 66%,rgba(191,187,189,.52),transparent 85%),
+      radial-gradient(ellipse 49% 14% at 79% 79%,rgba(224,204,171,.43),transparent 84%),
+      radial-gradient(ellipse 41% 12% at 19% 87%,rgba(207,202,203,.42),transparent 83%);
+    filter:blur(26px);opacity:1
+  }
+}
+@media(max-width:700px){
+  #selected-projects .project-jewelry .carousel::before{
+    background:
+      radial-gradient(ellipse 48% 15% at 25% 29%,rgba(184,174,178,.4),transparent 84%),
+      radial-gradient(ellipse 45% 14% at 72% 45%,rgba(219,199,174,.34),transparent 84%),
+      radial-gradient(ellipse 52% 17% at 46% 72%,rgba(199,194,194,.37),transparent 85%);
+    filter:blur(20px);opacity:.98
+  }
+}
