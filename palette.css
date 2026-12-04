@@ -2826,3 +2826,14 @@ html,body{max-width:100%;overflow-x:clip}
 /* Footer heading accent: emphasize the closing phrase, not the word project. */
 .contact h2 i{color:#365f9c!important}
 .contact .contact-project{color:inherit!important}
+
+
+/* Desktop jewelry brushes align to the viewport despite the editorial left offset. */
+@media(min-width:701px){
+  #selected-projects .project-jewelry::before{left:-9vw!important;width:100vw!important}
+}
+@media(max-width:700px){
+  #selected-projects .project-jewelry::before{left:-7vw!important;width:100vw!important}
+}
+/* Make the requested footer phrase accent win over earlier heading treatments. */
+#contact .contact-layout h2 i{color:#4658a8!important;text-decoration:none!important}
