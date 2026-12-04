@@ -2470,3 +2470,49 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     width:198%;height:196%;left:-49%;top:-48%;filter:blur(32px)
   }
 }
+
+
+/* FRAGRANCE CAMPAIGN — separate soft brushstrokes and faint floral accents, never a solid panel. */
+#selected-projects .project-fragrance .carousel::before{
+  width:198%;height:198%;left:-49%;top:-49%;
+  clip-path:none;border-radius:50% 42% 56% 44% / 44% 52% 48% 56%;
+  background:
+    radial-gradient(ellipse 47% 13% at 40% 18%,rgba(203,151,159,.3),transparent 84%),
+    radial-gradient(ellipse 43% 12% at 61% 35%,rgba(220,180,158,.25),transparent 86%),
+    radial-gradient(ellipse 48% 14% at 42% 57%,rgba(222,185,158,.23),transparent 85%),
+    radial-gradient(ellipse 44% 13% at 61% 79%,rgba(126,169,163,.27),transparent 86%),
+    radial-gradient(ellipse 34% 10% at 31% 89%,rgba(140,181,172,.2),transparent 84%);
+  -webkit-mask-image:none;mask-image:none;
+  filter:blur(32px);transform:rotate(-8deg)
+}
+#selected-projects .project-fragrance .carousel::after{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  inset:0;left:0;right:0;top:0;bottom:0;width:auto;height:auto;
+  background:
+    /* pale rose petals, flower at upper left */
+    radial-gradient(ellipse 2.3% 8% at 16% 18%,rgba(199,147,154,.34) 0 62%,transparent 78%),
+    radial-gradient(ellipse 2.3% 8% at 20% 23%,rgba(215,165,158,.31) 0 62%,transparent 78%),
+    radial-gradient(ellipse 2.3% 8% at 20% 29%,rgba(198,151,155,.3) 0 62%,transparent 78%),
+    radial-gradient(ellipse 2.3% 8% at 15% 32%,rgba(221,179,159,.3) 0 62%,transparent 78%),
+    radial-gradient(ellipse 2.3% 8% at 11% 27%,rgba(205,157,159,.3) 0 62%,transparent 78%),
+    radial-gradient(ellipse 2.3% 8% at 11% 21%,rgba(220,174,159,.3) 0 62%,transparent 78%),
+    radial-gradient(circle 3px at 16% 25%,rgba(184,151,114,.42) 0 75%,transparent 100%),
+    /* a smaller, muted blossom at lower right */
+    radial-gradient(ellipse 1.8% 6% at 84% 66%,rgba(199,147,154,.29) 0 62%,transparent 78%),
+    radial-gradient(ellipse 1.8% 6% at 87% 70%,rgba(215,165,158,.27) 0 62%,transparent 78%),
+    radial-gradient(ellipse 1.8% 6% at 86% 75%,rgba(198,151,155,.26) 0 62%,transparent 78%),
+    radial-gradient(ellipse 1.8% 6% at 82% 76%,rgba(221,179,159,.26) 0 62%,transparent 78%),
+    radial-gradient(ellipse 1.8% 6% at 80% 72%,rgba(205,157,159,.26) 0 62%,transparent 78%),
+    radial-gradient(ellipse 1.8% 6% at 81% 68%,rgba(220,174,159,.26) 0 62%,transparent 78%),
+    radial-gradient(circle 2px at 83% 71%,rgba(184,151,114,.38) 0 75%,transparent 100%),
+    /* faint botanical brush traces */
+    radial-gradient(ellipse 26% 4% at 83% 31%,rgba(127,166,157,.18),transparent 84%),
+    radial-gradient(ellipse 24% 4% at 19% 72%,rgba(213,157,157,.17),transparent 84%);
+  opacity:.78;filter:blur(2px);transform:none
+}
+@media(max-width:700px){
+  #selected-projects .project-fragrance .carousel::before{
+    width:190%;height:188%;left:-45%;top:-44%;filter:blur(27px)
+  }
+  #selected-projects .project-fragrance .carousel::after{opacity:.62;filter:blur(2px)}
+}
