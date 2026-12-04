@@ -3188,3 +3188,61 @@ html,body{max-width:100%;overflow-x:clip}
     transform:rotate(-5deg)!important;filter:blur(9px)!important;opacity:.96!important
   }
 }
+
+
+/* Verified shared art direction: one continuous SURREAL backdrop; no per-image paint. */
+#exploration-groups .explore-group[data-group="surreal"]{
+  position:relative!important;isolation:isolate!important;overflow:visible!important;
+  background-image:
+    radial-gradient(ellipse 34% 18% at 13% 24%,rgba(229,139,143,.19),transparent 79%),
+    radial-gradient(ellipse 31% 16% at 77% 34%,rgba(212,177,131,.16),transparent 80%),
+    radial-gradient(ellipse 37% 19% at 31% 69%,rgba(226,165,157,.14),transparent 82%),
+    radial-gradient(ellipse 34% 17% at 82% 82%,rgba(157,177,185,.16),transparent 81%)!important;
+}
+#exploration-groups .explore-group[data-group="surreal"] .group-head,
+#exploration-groups .explore-group[data-group="surreal"] .work-grid{position:relative!important;z-index:1!important}
+#exploration-groups .explore-group[data-group="surreal"]::before{
+  content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+  inset:4% -5% 3%!important;pointer-events:none!important;opacity:1!important;filter:none!important;
+  background:
+    radial-gradient(ellipse 35% 12% at 15% 15%,rgba(238,151,151,.25),transparent 82%),
+    radial-gradient(ellipse 38% 13% at 81% 41%,rgba(216,184,143,.2),transparent 83%),
+    radial-gradient(ellipse 44% 15% at 37% 77%,rgba(174,188,192,.2),transparent 84%),
+    radial-gradient(ellipse 32% 11% at 85% 88%,rgba(210,164,178,.17),transparent 84%)!important;
+}
+#exploration-groups .explore-group[data-group="surreal"]::after{
+  content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+  left:8%!important;top:40%!important;width:84%!important;height:clamp(48px,6vw,92px)!important;
+  pointer-events:none!important;border:0!important;border-radius:0!important;
+  background:linear-gradient(100deg,rgba(228,157,151,.02),rgba(228,157,151,.26) 20%,rgba(216,184,143,.22) 47%,rgba(157,177,185,.2) 72%,rgba(157,177,185,.02))!important;
+  clip-path:polygon(0 45%,9% 34%,18% 42%,29% 18%,41% 31%,53% 12%,64% 27%,76% 8%,88% 22%,100% 14%,96% 56%,84% 72%,72% 61%,58% 88%,43% 70%,29% 95%,15% 75%,4% 83%)!important;
+  transform:rotate(-5deg)!important;filter:blur(3px)!important;opacity:.9!important;
+}
+#exploration-groups .work-grid[data-layout="surreal"]{background:transparent!important;background-image:none!important}
+#exploration-groups .work-grid[data-layout="surreal"]::before,
+#exploration-groups .work-grid[data-layout="surreal"]::after,
+#exploration-groups .work-grid[data-layout="surreal"] .work-item::before,
+#exploration-groups .work-grid[data-layout="surreal"] .work-item::after{
+  content:none!important;display:none!important;background:none!important;border:0!important;box-shadow:none!important;
+}
+/* Cake-toned accent belongs to the shared backdrop, beside the upper-left artwork. */
+#exploration-groups .explore-group[data-group="surreal"]{
+  background-image:
+    radial-gradient(ellipse 29% 14% at 16% 31%,rgba(233,139,145,.23),transparent 80%),
+    radial-gradient(ellipse 34% 15% at 76% 35%,rgba(212,177,131,.15),transparent 82%),
+    radial-gradient(ellipse 38% 18% at 31% 70%,rgba(226,165,157,.14),transparent 83%),
+    radial-gradient(ellipse 33% 16% at 82% 82%,rgba(157,177,185,.15),transparent 82%)!important;
+}
+
+/* Fashion & Objects — visible blue-gray brush in the lower-right negative space. */
+#exploration-groups .explore-group[data-group="fashion"]{position:relative!important;isolation:isolate!important;overflow:visible!important}
+#exploration-groups .explore-group[data-group="fashion"] .group-head,
+#exploration-groups .explore-group[data-group="fashion"] .work-grid{position:relative!important;z-index:1!important}
+#exploration-groups .explore-group[data-group="fashion"]::after{
+  content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+  right:-1.5%!important;bottom:1.5%!important;width:clamp(150px,20vw,280px)!important;height:clamp(24px,2.8vw,38px)!important;
+  pointer-events:none!important;border:0!important;border-radius:0!important;
+  background:linear-gradient(100deg,rgba(135,151,169,.06),rgba(135,151,169,.42) 32%,rgba(177,183,191,.31) 70%,rgba(177,183,191,.02))!important;
+  clip-path:polygon(0 57%,11% 45%,24% 51%,36% 23%,49% 37%,62% 13%,74% 26%,87% 9%,100% 17%,96% 53%,83% 68%,69% 58%,54% 88%,39% 70%,25% 96%,12% 77%,3% 84%)!important;
+  transform:rotate(-5deg)!important;filter:blur(1px)!important;opacity:.92!important;
+}
