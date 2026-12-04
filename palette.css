@@ -2669,3 +2669,8 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
   #selected-projects .project-jewelry .carousel::before{filter:blur(3px);opacity:.8}
   #selected-projects .project-jewelry .carousel::after{filter:blur(3px);opacity:.72}
 }
+
+/* Ensure the second jewel-toned brush sits fully behind the carousel slides. */
+#selected-projects .project-jewelry .carousel::after{
+  left:-12%;right:-12%;top:-16%;bottom:-16%;width:auto;height:auto
+}
