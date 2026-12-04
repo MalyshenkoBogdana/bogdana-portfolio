@@ -2954,3 +2954,37 @@ html,body{max-width:100%;overflow-x:clip}
 @media(min-width:701px){
   #exploration-groups .work-grid[data-layout="fashion"] .work-item.video-work:nth-child(1){width:112%!important}
 }
+
+
+/* SURREAL & PLAYFUL — merge old angular panels into one soft backdrop. */
+#exploration-groups .work-grid[data-layout="surreal"]{
+  background:transparent!important;background-image:none!important
+}
+#exploration-groups .work-grid[data-layout="surreal"]::before{
+  clip-path:none!important;
+  inset:-4% -3% -3%!important;
+  border:0!important;border-radius:57% 43% 52% 48% / 44% 52% 48% 56%!important;
+  background:
+    radial-gradient(ellipse 45% 34% at 22% 24%,rgba(241,111,88,.25),transparent 78%),
+    radial-gradient(ellipse 46% 37% at 65% 44%,rgba(37,185,176,.22),transparent 78%),
+    radial-gradient(ellipse 39% 33% at 76% 76%,rgba(217,239,85,.18),transparent 78%),
+    radial-gradient(ellipse 43% 31% at 38% 80%,rgba(176,151,213,.17),transparent 79%);
+  filter:blur(32px)!important;opacity:.92!important
+}
+#exploration-groups .work-grid[data-layout="surreal"]::after{
+  clip-path:none!important;
+  left:7%!important;right:auto!important;top:37%!important;bottom:auto!important;
+  width:86%!important;height:28%!important;
+  border:0!important;border-radius:56% 44% 50% 50% / 52% 46% 54% 48%!important;
+  background:linear-gradient(112deg,rgba(241,111,88,.14),rgba(217,239,85,.14) 47%,rgba(37,185,176,.17))!important;
+  filter:blur(24px)!important;transform:rotate(-4deg)!important;opacity:.78!important
+}
+@media(max-width:700px){
+  #exploration-groups .work-grid[data-layout="surreal"]::before{
+    inset:-3% -2% -2%!important;filter:blur(22px)!important;opacity:.78!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"]::after{
+    left:7%!important;top:38%!important;width:86%!important;height:24%!important;
+    filter:blur(18px)!important;opacity:.68!important
+  }
+}
