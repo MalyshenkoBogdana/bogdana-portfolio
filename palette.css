@@ -3246,3 +3246,26 @@ html,body{max-width:100%;overflow-x:clip}
   clip-path:polygon(0 57%,11% 45%,24% 51%,36% 23%,49% 37%,62% 13%,74% 26%,87% 9%,100% 17%,96% 53%,83% 68%,69% 58%,54% 88%,39% 70%,25% 96%,12% 77%,3% 84%)!important;
   transform:rotate(-5deg)!important;filter:blur(1px)!important;opacity:.92!important;
 }
+
+
+/* FRAGRANCE CAMPAIGN — extend the wash cleanly to both viewport edges and soften its perimeter. */
+#selected-projects .project-fragrance::before{
+  left:calc((100% - 100vw)/2)!important;
+  right:auto!important;
+  width:100vw!important;
+  max-width:none!important;
+  -webkit-mask-image:radial-gradient(ellipse 108% 104% at 50% 50%,#000 20%,rgba(0,0,0,.94) 53%,rgba(0,0,0,.68) 74%,rgba(0,0,0,.3) 90%,transparent 100%)!important;
+  mask-image:radial-gradient(ellipse 108% 104% at 50% 50%,#000 20%,rgba(0,0,0,.94) 53%,rgba(0,0,0,.68) 74%,rgba(0,0,0,.3) 90%,transparent 100%)!important;
+  filter:blur(17px)!important;
+}
+@media(min-width:701px){
+  #selected-projects .project-fragrance::before{
+    left:calc((100% - 100vw)/2)!important;width:100vw!important
+  }
+}
+@media(max-width:700px){
+  #selected-projects .project-fragrance::before{
+    left:calc((100% - 100vw)/2)!important;width:100vw!important;
+    top:-55px!important;bottom:-55px!important;filter:blur(13px)!important
+  }
+}
