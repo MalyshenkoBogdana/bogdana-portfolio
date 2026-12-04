@@ -3090,3 +3090,21 @@ html,body{max-width:100%;overflow-x:clip}
     radial-gradient(ellipse 34% 24% at 72% 76%,rgba(126,181,175,.37),transparent 85%),
     radial-gradient(ellipse 68% 75% at 49% 50%,rgba(230,216,206,.18),transparent 100%)!important
 }
+
+
+/* Fashion & Objects — keep the blue-gray brush visible below the final artwork. */
+@media(min-width:1000px){
+  #exploration-groups .work-grid[data-layout="fashion"]::after{display:none!important}
+  #exploration-groups .explore-group[data-group="fashion"]{
+    position:relative!important;overflow:visible!important
+  }
+  #exploration-groups .explore-group[data-group="fashion"]::after{
+    content:""!important;display:block!important;position:absolute!important;z-index:3!important;
+    right:clamp(28px,5vw,84px)!important;bottom:-22px!important;
+    width:clamp(150px,15vw,230px)!important;height:clamp(11px,1.15vw,17px)!important;
+    pointer-events:none!important;border:0!important;border-radius:0!important;
+    background:linear-gradient(105deg,rgba(105,124,148,.12),rgba(105,124,148,.76) 28%,rgba(132,148,168,.88) 72%,rgba(132,148,168,.12))!important;
+    clip-path:polygon(0 53%,12% 32%,27% 42%,43% 16%,59% 31%,76% 5%,100% 18%,94% 62%,77% 75%,59% 55%,42% 88%,25% 68%,8% 82%)!important;
+    transform:rotate(-8deg)!important;opacity:1!important
+  }
+}
