@@ -3077,3 +3077,16 @@ html,body{max-width:100%;overflow-x:clip}
   border:0!important;outline:0!important;box-shadow:none!important;border-radius:0!important;
   transform-origin:center!important;scale:1.012
 }
+
+
+/* FRAGRANCE CAMPAIGN — peach title stroke and a gently brighter color wash. */
+#selected-projects .project-fragrance .project-meta h3::after{
+  background:rgba(224,153,126,.68)!important
+}
+#selected-projects .project-fragrance::before{
+  background:
+    radial-gradient(ellipse 35% 26% at 31% 24%,rgba(216,119,146,.41),transparent 84%),
+    radial-gradient(ellipse 42% 32% at 57% 51%,rgba(235,174,139,.38),transparent 86%),
+    radial-gradient(ellipse 34% 24% at 72% 76%,rgba(126,181,175,.37),transparent 85%),
+    radial-gradient(ellipse 68% 75% at 49% 50%,rgba(230,216,206,.18),transparent 100%)!important
+}
