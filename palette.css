@@ -2450,3 +2450,23 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     width:190%;height:190%;left:-45%;top:-45%;filter:blur(30px)
   }
 }
+
+
+/* FRAGRANCE CAMPAIGN — broad, soft-edged flowing stain with a muted vertical color blend. */
+#selected-projects .project-fragrance .carousel::before{
+  width:202%;height:208%;left:-51%;top:-54%;
+  clip-path:none;
+  border-radius:54% 46% 62% 38% / 39% 48% 52% 61%;
+  background:
+    radial-gradient(ellipse 47% 31% at 40% 19%,rgba(205,151,158,.29),transparent 78%),
+    radial-gradient(ellipse 43% 34% at 61% 49%,rgba(224,184,157,.25),transparent 80%),
+    radial-gradient(ellipse 48% 34% at 52% 82%,rgba(130,173,166,.26),transparent 80%),
+    linear-gradient(180deg,rgba(209,157,165,.14) 0%,rgba(225,194,173,.12) 48%,rgba(130,173,166,.14) 100%);
+  -webkit-mask-image:none;mask-image:none;
+  filter:blur(42px);transform:rotate(-5deg)
+}
+@media(max-width:700px){
+  #selected-projects .project-fragrance .carousel::before{
+    width:198%;height:196%;left:-49%;top:-48%;filter:blur(32px)
+  }
+}
