@@ -89,10 +89,11 @@ lightboxVideo.addEventListener('click',()=>{if(!lightboxVideo.controls&&!lightbo
 lightbox.append(lightboxClose,lightboxImage,lightboxVideo);document.body.append(lightbox);
 let lightboxTrigger=null;
 function openImage(image){lightboxTrigger=image;lightboxVideo.pause();lightboxVideo.removeAttribute('src');lightboxVideo.load();lightboxVideo.hidden=true;lightboxImage.hidden=false;lightboxImage.src=image.currentSrc||image.src;lightboxImage.alt=image.alt;lightbox.showModal()}
-function openVideo(video){lightboxTrigger=video;lightboxVideo.controls=true;lightboxImage.hidden=true;lightboxVideo.hidden=false;lightboxVideo.src=video.currentSrc||video.querySelector('source')?.src||'';lightboxVideo.poster=video.poster||'';lightbox.showModal();lightboxVideo.play().catch(()=>{})}
+function openVideo(video){lightboxTrigger=video;lightboxVideo.controls=true;lightboxImage.hidden=true;lightboxVideo.hidden=false;lightboxVideo.src=video.currentSrc||video.querySelector('source')?.src||'';lightboxVideo.poster=video.poster||'';lightboxVideo.muted=false;lightbox.showModal();lightboxVideo.play().catch(()=>{})}
 lightboxClose.addEventListener('click',()=>lightbox.close());
 lightbox.addEventListener('click',event=>{if(event.target===lightbox)lightbox.close()});
 lightbox.addEventListener('close',()=>{lightboxImage.removeAttribute('src');lightboxVideo.pause();lightboxVideo.removeAttribute('src');lightboxVideo.load();lightboxVideo.controls=true;const trigger=lightboxTrigger;if(trigger){trigger.classList.add('lightbox-return-focus');trigger.addEventListener('blur',()=>trigger.classList.remove('lightbox-return-focus'),{once:true});trigger.focus({preventScroll:true})}lightboxTrigger=null});
+const videoPreloadObserver='IntersectionObserver' in window?new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){const video=entry.target;video.preload='metadata';video.load();videoPreloadObserver.unobserve(video)}}),{rootMargin:'500px 0px'}):null;
 function makePlaceholder(title,kind,bg){
   const box=document.createElement('div');box.className='asset-placeholder';box.style.setProperty('--slot',bg);
   const copy=document.createElement('div');copy.className='placeholder-copy';
@@ -106,8 +107,8 @@ function makeMedia(title,kind,bg,key){
   if(!source)return makePlaceholder(title,kind,bg);
   if(kind==='VIDEO'){
     const frame=document.createElement('div');frame.className='video-frame';
-    const video=document.createElement('video');video.className='portfolio-video';video.controls=false;video.preload='metadata';video.playsInline=true;video.setAttribute('aria-label',title);if(typeof entry==='object'&&entry.poster)video.poster=entry.poster;
-    const sourceEl=document.createElement('source');sourceEl.src=source;video.append(sourceEl);
+    const video=document.createElement('video');video.className='portfolio-video';video.controls=false;video.preload='none';video.autoplay=false;video.muted=true;video.pause();video.playsInline=true;video.setAttribute('aria-label',title);if(typeof entry==='object'&&entry.poster)video.poster=entry.poster;
+    const sourceEl=document.createElement('source');sourceEl.src=source;video.append(sourceEl);if(videoPreloadObserver)videoPreloadObserver.observe(video);else{video.preload='metadata';video.load()}
     const toggle=document.createElement('button');toggle.type='button';toggle.className='video-toggle';toggle.dataset.videoToggle='';toggle.setAttribute('aria-label',currentLanguage==='uk'?'Відтворити відео':'Play video');
     toggle.innerHTML='<svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 5.5h3v13h-3zm6 0h3v13h-3z"/></svg>';
     const updateToggle=()=>{frame.classList.toggle('is-playing',!video.paused);toggle.setAttribute('aria-label',video.paused?(currentLanguage==='uk'?'Відтворити відео':'Play video'):(currentLanguage==='uk'?'Призупинити відео':'Pause video'))};
@@ -122,7 +123,7 @@ function makeMedia(title,kind,bg,key){
     video.addEventListener('play',()=>{document.querySelectorAll('.portfolio-video').forEach(other=>{if(other!==video)other.pause()});frame.classList.add('is-playing');updateToggle()});
     video.addEventListener('pause',()=>{frame.classList.remove('is-playing');updateToggle()});
     video.addEventListener('ended',()=>{video.currentTime=Math.max(video.duration-.06,0);updateToggle()});
-    toggle.addEventListener('click',()=>{if(video.paused){if(video.currentTime>=video.duration-.2)video.currentTime=0;video.play().catch(()=>updateToggle())}else video.pause()});
+    toggle.addEventListener('click',()=>{if(video.paused){video.muted=false;if(video.currentTime>=video.duration-.2)video.currentTime=0;video.play().catch(()=>updateToggle())}else video.pause()});
     frame.append(video,toggle);return frame;
   }
   const image=document.createElement('img');image.className='portfolio-image';image.src=source;image.alt=title;image.loading=(key.startsWith('jewelry|')||key==='fashion|HERO / Model + Outfit')?'eager':'lazy';image.fetchPriority=key.startsWith('jewelry|')||key==='fashion|HERO / Model + Outfit'?'high':'auto';image.decoding=key.startsWith('jewelry|')?'sync':'async';if(key.startsWith('jewelry|'))image.decode().catch(()=>{});image.tabIndex=0;image.setAttribute('role','button');image.setAttribute('aria-label',`${title} — open full-size image`);image.addEventListener('click',()=>openImage(image));image.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();const slide=image.closest('.slide');if(slide&&!slide.classList.contains('is-active'))slide.click();else openImage(image)}});return image;
