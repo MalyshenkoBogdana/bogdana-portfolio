@@ -3149,3 +3149,14 @@ html,body{max-width:100%;overflow-x:clip}
     content:none!important;display:none!important
   }
 }
+
+
+/* FRAGRANCE CAMPAIGN — keep the existing hues, flowing from turquoise at the top to pink below. */
+#selected-projects .project-fragrance::before{
+  background:linear-gradient(
+    180deg,
+    rgba(126,181,175,.37) 0%,
+    rgba(235,174,139,.38) 50%,
+    rgba(216,119,146,.41) 100%
+  )!important
+}
