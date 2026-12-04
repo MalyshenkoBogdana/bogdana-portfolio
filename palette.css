@@ -3061,7 +3061,7 @@ html,body{max-width:100%;overflow-x:clip}
     content:""!important;position:absolute!important;z-index:0!important;pointer-events:none!important;
     right:4%!important;bottom:5%!important;width:clamp(150px,15vw,230px)!important;height:clamp(11px,1.15vw,17px)!important;
     border:0!important;border-radius:0!important;
-    background:linear-gradient(105deg,rgba(116,137,160,.08),rgba(127,145,164,.62) 28%,rgba(190,166,126,.78) 72%,rgba(190,166,126,.08))!important;
+    background:linear-gradient(105deg,rgba(105,124,148,.08),rgba(105,124,148,.72) 28%,rgba(132,148,168,.82) 72%,rgba(132,148,168,.08))!important;
     clip-path:polygon(0 53%,12% 32%,27% 42%,43% 16%,59% 31%,76% 5%,100% 18%,94% 62%,77% 75%,59% 55%,42% 88%,25% 68%,8% 82%)!important;
     transform:rotate(-8deg)!important;opacity:.94!important
   }
