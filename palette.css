@@ -2410,3 +2410,23 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     radial-gradient(ellipse 25% 24% at 61% 78%,rgba(144,72,91,.16) 0%,rgba(144,72,91,.1) 42%,transparent 82%);
   filter:blur(28px)
 }
+
+
+/* FRAGRANCE CAMPAIGN — explicit asymmetrical organic silhouette, softened at its edges. */
+#selected-projects .project-fragrance .carousel::before{
+  width:164%;height:178%;left:-32%;top:-39%;
+  border-radius:46% 54% 62% 38% / 42% 61% 39% 58%;
+  clip-path:polygon(8% 27%,18% 16%,34% 18%,46% 8%,58% 14%,69% 7%,82% 17%,94% 14%,90% 30%,100% 41%,91% 53%,96% 67%,82% 72%,76% 88%,61% 82%,49% 96%,37% 83%,22% 91%,19% 75%,5% 67%,13% 53%,0% 43%,12% 37%);
+  background:
+    radial-gradient(ellipse 35% 39% at 31% 43%,rgba(214,112,139,.42) 0%,rgba(214,112,139,.28) 40%,transparent 78%),
+    radial-gradient(ellipse 29% 31% at 51% 27%,rgba(239,177,132,.4) 0%,rgba(239,177,132,.24) 44%,transparent 80%),
+    radial-gradient(ellipse 34% 37% at 69% 56%,rgba(87,165,157,.38) 0%,rgba(87,165,157,.24) 43%,transparent 79%),
+    radial-gradient(ellipse 29% 27% at 39% 76%,rgba(103,177,167,.27) 0%,rgba(103,177,167,.16) 42%,transparent 82%),
+    radial-gradient(ellipse 25% 24% at 61% 78%,rgba(144,72,91,.16) 0%,rgba(144,72,91,.1) 42%,transparent 82%);
+  filter:blur(32px);transform:rotate(-12deg)
+}
+@media(max-width:700px){
+  #selected-projects .project-fragrance .carousel::before{
+    width:170%;height:170%;left:-35%;top:-35%;filter:blur(28px)
+  }
+}
