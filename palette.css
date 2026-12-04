@@ -2388,3 +2388,13 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     width:200%;height:184%;left:-50%;top:-42%;filter:blur(25px)
   }
 }
+
+
+/* FRAGRANCE CAMPAIGN — softer background intensity, preserving the irregular feathered blooms. */
+#selected-projects .project-fragrance .carousel::before{
+  background:
+    radial-gradient(ellipse 34% 39% at 34% 43%,rgba(220,107,128,.36) 0%,rgba(220,107,128,.25) 38%,transparent 78%),
+    radial-gradient(ellipse 31% 36% at 67% 58%,rgba(176,82,104,.29) 0%,rgba(176,82,104,.19) 42%,transparent 79%),
+    radial-gradient(ellipse 26% 30% at 52% 29%,rgba(235,177,126,.32) 0%,rgba(235,177,126,.19) 44%,transparent 80%),
+    radial-gradient(ellipse 29% 27% at 61% 77%,rgba(125,43,68,.18) 0%,rgba(125,43,68,.12) 42%,transparent 82%)
+}
