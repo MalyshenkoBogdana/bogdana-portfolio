@@ -2647,3 +2647,25 @@ html[lang="uk"] #creative-explorations .work-grid[data-layout="beauty"]::after,h
     filter:blur(20px);opacity:.98
   }
 }
+
+
+/* LUXURY JEWELRY — loose, thick-brush strokes instead of a continuous background panel. */
+#selected-projects .project-jewelry .carousel::before{
+  display:block!important;content:"";position:absolute;z-index:-1;pointer-events:none;
+  inset:-16% -12%;border:0;border-radius:0;box-shadow:none;
+  clip-path:polygon(18% 42%,22% 37%,28% 36%,34% 32%,41% 30%,48% 26%,55% 24%,62% 20%,69% 18%,75% 14%,81% 13%,84% 16%,79% 20%,73% 23%,67% 27%,60% 30%,54% 34%,47% 36%,40% 40%,33% 42%,27% 46%,21% 47%);
+  background:linear-gradient(111deg,rgba(181,174,177,.34),rgba(220,203,178,.54) 48%,rgba(182,176,179,.36));
+  filter:blur(4px);transform:rotate(-2deg);opacity:.94
+}
+#selected-projects .project-jewelry .carousel::after{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  inset:-16% -12%;width:auto;height:auto;right:auto;top:auto;
+  border:0;border-radius:0;box-shadow:none;
+  clip-path:polygon(28% 73%,34% 69%,42% 68%,49% 64%,56% 61%,63% 57%,70% 54%,77% 50%,83% 48%,87% 50%,82% 54%,75% 58%,68% 62%,61% 66%,54% 69%,47% 73%,40% 75%,34% 78%,29% 78%);
+  background:linear-gradient(106deg,rgba(219,202,176,.18),rgba(177,171,176,.38) 53%,rgba(219,202,176,.2));
+  filter:blur(4px);transform:rotate(2deg);opacity:.88
+}
+@media(max-width:700px){
+  #selected-projects .project-jewelry .carousel::before{filter:blur(3px);opacity:.8}
+  #selected-projects .project-jewelry .carousel::after{filter:blur(3px);opacity:.72}
+}
