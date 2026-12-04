@@ -3160,3 +3160,17 @@ html,body{max-width:100%;overflow-x:clip}
     rgba(216,119,146,.41) 100%
   )!important
 }
+
+
+/* FRAGRANCE CAMPAIGN — extend the upper wave and feather the color farther at the edges. */
+#selected-projects .project-fragrance::before{
+  clip-path:polygon(
+    0 36%,3% 35%,6% 32%,9% 29%,12% 25%,15% 23%,19% 21%,23% 21%,27% 19%,31% 15%,
+    35% 12%,39% 10%,43% 6%,47% 4%,51% 2%,55% 0,
+    100% 0,100% 62%,97% 63%,94% 66%,91% 69%,88% 72%,85% 74%,82% 76%,79% 78%,
+    76% 81%,73% 84%,70% 88%,67% 92%,64% 96%,61% 100%,0 100%
+  )!important;
+  -webkit-mask-image:radial-gradient(ellipse 84% 82% at 50% 50%,#000 36%,rgba(0,0,0,.88) 60%,rgba(0,0,0,.48) 82%,transparent 100%)!important;
+  mask-image:radial-gradient(ellipse 84% 82% at 50% 50%,#000 36%,rgba(0,0,0,.88) 60%,rgba(0,0,0,.48) 82%,transparent 100%)!important;
+  filter:blur(11px)!important
+}
