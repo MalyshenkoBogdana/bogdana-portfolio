@@ -3108,3 +3108,44 @@ html,body{max-width:100%;overflow-x:clip}
     transform:rotate(-8deg)!important;opacity:1!important
   }
 }
+
+
+/* SURREAL & PLAYFUL — one shared desktop backdrop, no decoration attached to individual photos. */
+@media(min-width:1000px){
+  #exploration-groups .explore-group[data-group="surreal"]{
+    position:relative!important;isolation:isolate!important;overflow:visible!important
+  }
+  #exploration-groups .explore-group[data-group="surreal"] .group-head,
+  #exploration-groups .explore-group[data-group="surreal"] .work-grid{
+    position:relative!important;z-index:2!important
+  }
+  #exploration-groups .explore-group[data-group="surreal"]::before{
+    content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+    inset:-5% -7% -4%!important;pointer-events:none!important;filter:blur(17px)!important;opacity:.92!important;
+    background:
+      radial-gradient(ellipse 42% 13% at 17% 31%,rgba(241,130,111,.25),transparent 82%),
+      radial-gradient(ellipse 43% 14% at 76% 26%,rgba(66,178,171,.22),transparent 82%),
+      radial-gradient(ellipse 39% 15% at 28% 69%,rgba(185,157,216,.21),transparent 84%),
+      radial-gradient(ellipse 44% 16% at 78% 76%,rgba(222,202,91,.2),transparent 83%),
+      radial-gradient(ellipse 68% 55% at 50% 51%,rgba(240,219,204,.1),transparent 100%)!important
+  }
+  #exploration-groups .explore-group[data-group="surreal"]::after{
+    content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+    right:-1%;top:27%;width:clamp(260px,32vw,470px);height:clamp(24px,3vw,42px);
+    pointer-events:none!important;border:0!important;border-radius:0!important;
+    background:linear-gradient(108deg,rgba(241,130,111,.04),rgba(231,154,139,.38) 27%,rgba(184,158,210,.34) 63%,rgba(64,174,169,.13))!important;
+    clip-path:polygon(0 53%,8% 36%,18% 43%,29% 19%,42% 32%,55% 7%,69% 24%,82% 11%,100% 20%,96% 51%,85% 66%,72% 53%,58% 84%,44% 63%,29% 91%,16% 70%,5% 81%)!important;
+    transform:rotate(-8deg)!important;filter:blur(3px)!important;opacity:.9!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"]{
+    background:transparent!important;background-image:none!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"]::before,
+  #exploration-groups .work-grid[data-layout="surreal"]::after{
+    content:none!important;display:none!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item::before,
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item::after{
+    content:none!important;display:none!important
+  }
+}
