@@ -3174,3 +3174,17 @@ html,body{max-width:100%;overflow-x:clip}
   mask-image:radial-gradient(ellipse 84% 82% at 50% 50%,#000 36%,rgba(0,0,0,.88) 60%,rgba(0,0,0,.48) 82%,transparent 100%)!important;
   filter:blur(11px)!important
 }
+
+
+/* SURREAL & PLAYFUL — a soft strawberry-peach accent beside the cake, behind the artwork. */
+@media(min-width:1000px){
+  #exploration-groups .work-grid[data-layout="surreal"]::before{
+    content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+    left:-4%!important;top:3%!important;width:46%!important;height:52%!important;
+    pointer-events:none!important;border:0!important;box-shadow:none!important;
+    background:radial-gradient(ellipse 74% 66% at 48% 51%,
+      rgba(232,137,139,.34) 0%,rgba(241,174,155,.25) 45%,rgba(245,207,180,.12) 68%,transparent 84%)!important;
+    clip-path:polygon(5% 31%,14% 13%,29% 9%,45% 0,63% 10%,81% 8%,98% 26%,91% 47%,100% 68%,83% 91%,63% 84%,43% 100%,23% 84%,3% 69%)!important;
+    transform:rotate(-5deg)!important;filter:blur(9px)!important;opacity:.96!important
+  }
+}
