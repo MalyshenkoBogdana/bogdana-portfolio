@@ -2988,3 +2988,26 @@ html,body{max-width:100%;overflow-x:clip}
     filter:blur(18px)!important;opacity:.68!important
   }
 }
+
+
+/* Fashion & Objects — luxury-toned angular backing and clean video edges. */
+@media(min-width:701px){
+  #exploration-groups .work-grid[data-layout="fashion"] .work-item.video-work:nth-child(1){
+    width:109%!important;
+    transform:scale(.98) rotate(-.5deg)!important;
+    transform-origin:center
+  }
+  #exploration-groups .work-grid[data-layout="fashion"] .work-item.video-work:nth-child(1)::before{
+    z-index:0!important;
+    inset:-5% -10% -3% -11%!important;
+    background:linear-gradient(137deg,rgba(185,157,116,.94) 0%,rgba(213,199,173,.9) 58%,rgba(160,151,139,.76) 100%)!important;
+    clip-path:polygon(1% 5%,96% 0,100% 88%,92% 100%,2% 94%)!important;
+    transform:rotate(-1.5deg)!important;
+    filter:none!important
+  }
+  #exploration-groups .work-grid[data-layout="fashion"] .work-item.video-work:nth-child(1) .video-frame,
+  #exploration-groups .work-grid[data-layout="fashion"] .work-item.video-work:nth-child(1) .portfolio-video{
+    border:0!important;outline:0!important;box-shadow:none!important;
+    border-radius:0!important;clip-path:none!important
+  }
+}
