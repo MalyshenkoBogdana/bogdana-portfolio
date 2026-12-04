@@ -2948,3 +2948,9 @@ html,body{max-width:100%;overflow-x:clip}
       linear-gradient(166deg,transparent 0 84%,rgba(154,129,87,.5) 84.04% 84.12%,transparent 84.2% 100%)!important;
   }
 }
+
+
+/* Slightly reduce only the Fashion & Objects video on desktop. */
+@media(min-width:701px){
+  #exploration-groups .work-grid[data-layout="fashion"] .work-item.video-work:nth-child(1){width:112%!important}
+}
