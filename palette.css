@@ -3476,3 +3476,24 @@ html,body{max-width:100%;overflow-x:clip}
 @media(max-width:700px){
   #exploration-groups .group-head h3::after{height:.3em!important;opacity:.3!important}
 }
+
+
+/* LUXURY JEWELRY — restore one long pearl-gray brush behind the images, with no green cast. */
+#selected-projects .project-jewelry .carousel-track{
+  position:relative!important;z-index:0!important;isolation:isolate!important
+}
+#selected-projects .project-jewelry .carousel-track::before{
+  content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+  left:-6%!important;top:84%!important;width:112%!important;height:clamp(18px,2.4vw,34px)!important;
+  pointer-events:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+  clip-path:polygon(0 58%,7% 42%,18% 48%,29% 29%,41% 38%,52% 19%,64% 32%,76% 14%,88% 24%,100% 9%,97% 56%,87% 65%,74% 55%,61% 79%,49% 65%,36% 88%,24% 73%,12% 94%,3% 77%)!important;
+  background:linear-gradient(102deg,rgba(170,171,175,.06),rgba(170,171,175,.42) 22%,rgba(218,217,216,.54) 54%,rgba(170,171,175,.34) 79%,rgba(170,171,175,.04))!important;
+  filter:blur(1px)!important;transform:rotate(-4deg)!important;opacity:.82!important
+}
+#selected-projects .project-jewelry .slide{z-index:1!important}
+#selected-projects .project-jewelry .slide.is-active{z-index:2!important}
+@media(max-width:700px){
+  #selected-projects .project-jewelry .carousel-track::before{
+    left:-8%!important;top:88%!important;width:116%!important;height:16px!important;opacity:.72!important
+  }
+}
