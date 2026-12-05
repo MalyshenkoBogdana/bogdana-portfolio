@@ -3544,3 +3544,17 @@ html,body{max-width:100%;overflow-x:clip}
 #exploration-groups .explore-group[data-group="surreal"]::after{
   content:none!important;display:none!important;background:none!important
 }
+
+
+/* BEAUTY & PRODUCT — place the caramel video wash behind every artwork. */
+#exploration-groups .work-grid[data-layout="beauty"]{
+  background-image:radial-gradient(
+    ellipse 31% 25% at 51% 60%,
+    rgba(255,157,133,.56) 0%,
+    rgba(255,157,133,.5) 60%,
+    rgba(255,157,133,0) 100%
+  )!important
+}
+#exploration-groups .work-grid[data-layout="beauty"] .work-item.video-work:nth-child(3)::before{
+  content:none!important;display:none!important;background:none!important
+}
