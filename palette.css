@@ -3269,3 +3269,41 @@ html,body{max-width:100%;overflow-x:clip}
     top:-55px!important;bottom:-55px!important;filter:blur(13px)!important
   }
 }
+
+
+/* Final placement fixes — full-bleed fragrance, connected paint, fashion brush, bag only. */
+/* Use supported calc syntax so the fragrance wash truly starts at viewport left. */
+#selected-projects .project-fragrance::before{
+  left:calc(50% - 50vw)!important;right:auto!important;width:100vw!important;max-width:none!important
+}
+@media(min-width:701px){#selected-projects .project-fragrance::before{left:calc(50% - 50vw)!important;width:100vw!important}}
+@media(max-width:700px){#selected-projects .project-fragrance::before{left:calc(50% - 50vw)!important;width:100vw!important}}
+
+/* Extend the cake-toned wash upward so it reaches the section title. */
+#exploration-groups .explore-group[data-group="surreal"]::before{
+  inset:-3% -5% 3%!important;
+  background:
+    radial-gradient(ellipse 43% 28% at 20% 17%,rgba(233,139,145,.29),transparent 82%),
+    radial-gradient(ellipse 38% 13% at 81% 41%,rgba(216,184,143,.2),transparent 83%),
+    radial-gradient(ellipse 44% 15% at 37% 77%,rgba(174,188,192,.2),transparent 84%),
+    radial-gradient(ellipse 32% 11% at 85% 88%,rgba(210,164,178,.17),transparent 84%)!important;
+}
+
+/* FASHION & OBJECTS — place a visible blue-gray brush in the lower-right grid area. */
+@media(min-width:701px){
+  #exploration-groups .explore-group[data-group="fashion"]::after{display:none!important;content:none!important}
+  #exploration-groups .work-grid[data-layout="fashion"]::after{
+    content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+    right:2%!important;bottom:5%!important;width:clamp(270px,29vw,470px)!important;height:clamp(48px,5vw,76px)!important;
+    pointer-events:none!important;border:0!important;border-radius:0!important;
+    background:
+      linear-gradient(171deg,transparent 0 9%,rgba(132,148,168,.12) 10%,rgba(132,148,168,.36) 20%,rgba(158,168,181,.49) 48%,rgba(132,148,168,.31) 78%,rgba(132,148,168,.04) 94%,transparent 100%),
+      repeating-linear-gradient(171deg,transparent 0 7px,rgba(255,255,255,.13) 8px 9px,transparent 10px 16px)!important;
+    clip-path:polygon(0 58%,3% 51%,7% 49%,11% 44%,15% 47%,20% 39%,26% 43%,32% 36%,39% 40%,46% 31%,53% 36%,61% 27%,68% 32%,75% 22%,82% 29%,89% 18%,96% 24%,100% 20%,98% 53%,94% 57%,90% 63%,85% 57%,79% 69%,72% 61%,66% 75%,59% 67%,52% 81%,45% 72%,38% 88%,31% 75%,24% 91%,17% 77%,10% 87%,4% 73%)!important;
+    transform:rotate(-4deg)!important;filter:blur(.7px)!important;opacity:.96!important
+  }
+  /* Lower only the final Dior bag artwork without changing the other two works. */
+  #exploration-groups .work-grid[data-layout="fashion"] .work-item:nth-child(3){
+    translate:0 12px!important
+  }
+}
