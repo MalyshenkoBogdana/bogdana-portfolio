@@ -3425,3 +3425,54 @@ html,body{max-width:100%;overflow-x:clip}
     width:68px!important;height:3px!important;margin-top:8px!important
   }
 }
+
+
+/* LUXURY JEWELRY — restore the upper white-gold wash and remove the cool cast. */
+#selected-projects .project-jewelry::before{
+  background:
+    radial-gradient(ellipse 39% 15% at 22% 31%,rgba(200,169,111,.49) 0%,rgba(200,169,111,.3) 47%,transparent 89%),
+    radial-gradient(ellipse 42% 15% at 43% 76%,rgba(214,187,137,.38) 0%,rgba(214,187,137,.22) 48%,transparent 89%)!important
+}
+@media(max-width:700px){
+  #selected-projects .project-jewelry::before{
+    background:
+      radial-gradient(ellipse 40% 15% at 21% 31%,rgba(200,169,111,.4) 0%,rgba(200,169,111,.24) 47%,transparent 89%),
+      radial-gradient(ellipse 42% 15% at 45% 76%,rgba(214,187,137,.32) 0%,rgba(214,187,137,.19) 48%,transparent 89%)!important
+  }
+}
+
+/* FASHION & OBJECTS — one blue-gray brush to the page edge; move blush between works. */
+@media(min-width:1000px){
+  #exploration-groups .explore-group[data-group="fashion"]::before{
+    background:
+      radial-gradient(ellipse 43% 31% at 17% 24%,rgba(190,151,91,.4),transparent 78%),
+      radial-gradient(ellipse 39% 27% at 19% 77%,rgba(204,177,137,.31),transparent 80%)!important
+  }
+  #exploration-groups .work-grid[data-layout="fashion"]::before{
+    content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+    left:56%!important;right:auto!important;top:25%!important;width:clamp(58px,6vw,92px)!important;height:clamp(12px,1.2vw,18px)!important;
+    pointer-events:none!important;border:0!important;border-radius:0!important;
+    background:#d9a8a1!important;
+    clip-path:polygon(0 45%,12% 29%,31% 38%,49% 17%,68% 29%,87% 9%,100% 18%,95% 57%,79% 67%,61% 58%,43% 85%,24% 72%,7% 93%)!important;
+    transform:rotate(-8deg)!important;opacity:.72!important
+  }
+  #exploration-groups .work-grid[data-layout="fashion"]::after{
+    right:calc((100% - 100vw)/2)!important;width:clamp(430px,47vw,760px)!important;
+    background:rgba(116,139,163,.4)!important;
+    filter:blur(.5px)!important;opacity:.9!important
+  }
+}
+
+/* Creative Explorations — translucent marker strokes over the title baseline. */
+#exploration-groups .group-head h3{
+  position:relative!important;isolation:isolate!important;display:inline-block!important;max-width:100%
+}
+#exploration-groups .group-head h3::after{
+  position:absolute!important;z-index:-1!important;left:-.035em!important;right:-.045em!important;
+  bottom:.08em!important;width:auto!important;height:.34em!important;margin:0!important;
+  clip-path:polygon(0 39%,8% 22%,28% 31%,49% 13%,70% 23%,100% 0,97% 58%,78% 71%,57% 61%,38% 83%,17% 71%,3% 100%)!important;
+  border-radius:0!important;opacity:.34!important;transform:rotate(-1.1deg)!important
+}
+@media(max-width:700px){
+  #exploration-groups .group-head h3::after{height:.3em!important;opacity:.3!important}
+}
