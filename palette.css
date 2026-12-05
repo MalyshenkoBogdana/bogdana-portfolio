@@ -3558,3 +3558,20 @@ html,body{max-width:100%;overflow-x:clip}
 #exploration-groups .work-grid[data-layout="beauty"] .work-item.video-work:nth-child(3)::before{
   content:none!important;display:none!important;background:none!important
 }
+
+
+/* LUXURY JEWELRY — exact final pre-today background fields (Dec 4). */
+#selected-projects .project-jewelry::before{
+  background:
+    radial-gradient(ellipse 39% 15% at 22% 31%,rgba(200,169,111,.49) 0%,rgba(200,169,111,.3) 47%,transparent 89%),
+    radial-gradient(ellipse 35% 14% at 76% 48%,rgba(177,179,183,.42) 0%,rgba(177,179,183,.25) 49%,transparent 89%),
+    radial-gradient(ellipse 42% 15% at 43% 76%,rgba(214,187,137,.38) 0%,rgba(214,187,137,.22) 48%,transparent 89%)!important
+}
+@media(max-width:700px){
+  #selected-projects .project-jewelry::before{
+    background:
+      radial-gradient(ellipse 40% 15% at 21% 31%,rgba(200,169,111,.4) 0%,rgba(200,169,111,.24) 47%,transparent 89%),
+      radial-gradient(ellipse 35% 14% at 78% 48%,rgba(177,179,183,.35) 0%,rgba(177,179,183,.21) 49%,transparent 89%),
+      radial-gradient(ellipse 42% 15% at 45% 76%,rgba(214,187,137,.32) 0%,rgba(214,187,137,.19) 48%,transparent 89%)!important
+  }
+}
