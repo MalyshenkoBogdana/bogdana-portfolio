@@ -3339,3 +3339,15 @@ html,body{max-width:100%;overflow-x:clip}
     transform:rotate(-7deg)!important;filter:blur(13px)!important;opacity:.96!important
   }
 }
+
+
+/* FASHION & OBJECTS — swap the two lower color washes; emphasize blue-gray on the right. */
+@media(min-width:1000px){
+  #exploration-groups .explore-group[data-group="fashion"]::before{
+    background:
+      radial-gradient(ellipse 43% 31% at 17% 24%,rgba(190,151,91,.4),transparent 78%),
+      radial-gradient(ellipse 39% 28% at 78% 27%,rgba(165,113,120,.3),transparent 78%),
+      radial-gradient(ellipse 39% 27% at 19% 77%,rgba(204,177,137,.31),transparent 80%),
+      radial-gradient(ellipse 47% 30% at 82% 77%,rgba(111,137,164,.52),transparent 81%)!important;
+  }
+}
