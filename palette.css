@@ -3371,3 +3371,27 @@ html,body{max-width:100%;overflow-x:clip}
     transform:rotate(-4deg)!important;filter:blur(9px)!important;opacity:.96!important
   }
 }
+
+
+/* SURREAL & PLAYFUL — solid lemon-toned abstract brush accents in the lower-right desktop space. */
+@media(min-width:1000px){
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(4){
+    overflow:visible!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(4)::before{
+    content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+    left:76%!important;top:66%!important;width:clamp(190px,23vw,340px)!important;height:clamp(54px,6.5vw,92px)!important;
+    pointer-events:none!important;border:0!important;box-shadow:none!important;
+    background:#d8bc62!important;
+    clip-path:polygon(0 47%,8% 38%,19% 42%,31% 25%,43% 34%,56% 14%,68% 28%,80% 10%,92% 18%,100% 8%,96% 43%,88% 54%,77% 48%,65% 70%,53% 59%,40% 84%,28% 71%,15% 92%,6% 74%,1% 78%)!important;
+    transform:rotate(-9deg)!important;opacity:.34!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(4)::after{
+    content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+    left:94%!important;top:81%!important;width:clamp(150px,18vw,265px)!important;height:clamp(34px,4vw,58px)!important;
+    pointer-events:none!important;border:0!important;box-shadow:none!important;
+    background:#729a9b!important;
+    clip-path:polygon(0 55%,12% 43%,24% 49%,37% 26%,51% 39%,65% 13%,79% 25%,91% 8%,100% 17%,96% 49%,84% 63%,71% 53%,57% 79%,42% 66%,27% 91%,14% 74%,3% 85%)!important;
+    transform:rotate(7deg)!important;opacity:.3!important
+  }
+}
