@@ -3403,3 +3403,25 @@ html,body{max-width:100%;overflow-x:clip}
     radial-gradient(ellipse 35% 14% at 76% 48%,rgba(177,179,183,.42) 0%,rgba(177,179,183,.25) 49%,transparent 89%),
     radial-gradient(ellipse 42% 15% at 43% 76%,rgba(214,187,137,.38) 0%,rgba(214,187,137,.22) 48%,transparent 89%)!important
 }
+
+
+/* Creative Explorations — refined, color-matched editorial heading strokes. */
+#exploration-groups .group-head h3::after{
+  width:clamp(72px,7.5vw,104px)!important;height:4px!important;margin-top:10px!important;
+  clip-path:polygon(0 42%,9% 28%,31% 36%,53% 19%,76% 25%,100% 0,96% 57%,75% 67%,51% 62%,29% 83%,8% 100%)!important;
+  border-radius:0!important;opacity:.88!important;transform:rotate(-1.2deg)!important
+}
+#exploration-groups .explore-group:nth-child(1) .group-head h3::after{
+  background:#bd7a78!important
+}
+#exploration-groups .explore-group[data-group="fashion"] .group-head h3::after{
+  background:#b49d78!important
+}
+#exploration-groups .explore-group[data-group="surreal"] .group-head h3::after{
+  background:#5b9992!important
+}
+@media(max-width:700px){
+  #exploration-groups .group-head h3::after{
+    width:68px!important;height:3px!important;margin-top:8px!important
+  }
+}
