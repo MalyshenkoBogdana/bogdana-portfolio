@@ -3351,3 +3351,23 @@ html,body{max-width:100%;overflow-x:clip}
       radial-gradient(ellipse 47% 30% at 82% 77%,rgba(111,137,164,.52),transparent 81%)!important;
   }
 }
+
+
+/* Surreal & Playful — fuller fruit-colored abstraction below the lower works. */
+@media(min-width:701px){
+  #exploration-groups .work-grid[data-layout="surreal"]{
+    position:relative!important;isolation:isolate!important;overflow:visible!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"]::after{
+    content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+    left:4%!important;bottom:-15%!important;width:92%!important;height:40%!important;
+    pointer-events:none!important;border:0!important;box-shadow:none!important;
+    background:
+      radial-gradient(ellipse 43% 59% at 18% 57%,rgba(235,160,169,.42),rgba(239,199,142,.23) 48%,transparent 81%),
+      radial-gradient(ellipse 38% 53% at 75% 55%,rgba(239,196,105,.4),transparent 79%),
+      radial-gradient(ellipse 43% 56% at 53% 77%,rgba(91,174,164,.31),transparent 82%),
+      linear-gradient(108deg,rgba(230,158,164,.04),rgba(239,194,127,.2) 43%,rgba(91,174,164,.12) 81%,rgba(91,174,164,.02))!important;
+    clip-path:polygon(0 47%,7% 35%,16% 41%,25% 18%,35% 31%,45% 10%,56% 25%,67% 4%,78% 22%,89% 13%,100% 30%,96% 49%,86% 62%,77% 49%,65% 74%,53% 61%,41% 89%,29% 72%,17% 96%,8% 76%,1% 85%)!important;
+    transform:rotate(-4deg)!important;filter:blur(9px)!important;opacity:.96!important
+  }
+}
