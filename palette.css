@@ -3575,3 +3575,56 @@ html,body{max-width:100%;overflow-x:clip}
       radial-gradient(ellipse 42% 15% at 45% 76%,rgba(214,187,137,.32) 0%,rgba(214,187,137,.19) 48%,transparent 89%)!important
   }
 }
+
+
+/* SURREAL & PLAYFUL — one solid geometric accent in the open lower-right area. */
+@media(min-width:1000px){
+  #exploration-groups .explore-group[data-group="surreal"]{
+    position:relative!important;isolation:isolate!important
+  }
+  #exploration-groups .explore-group[data-group="surreal"]::after{
+    content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+    right:-2%!important;top:56%!important;width:39%!important;height:22%!important;
+    pointer-events:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+    background:#d9bd65!important;
+    clip-path:polygon(4% 34%,18% 16%,34% 25%,51% 5%,69% 18%,86% 0,100% 13%,96% 42%,83% 56%,69% 47%,54% 72%,39% 61%,24% 87%,11% 72%,0 83%)!important;
+    transform:rotate(-4deg)!important;opacity:.42!important
+  }
+  #exploration-groups .explore-group[data-group="surreal"] .group-head,
+  #exploration-groups .explore-group[data-group="surreal"] .work-grid{
+    position:relative!important;z-index:1!important
+  }
+}
+
+/* BEAUTY & PRODUCT — keep the warm orange spot visible behind the carousel artworks. */
+#exploration-groups .work-grid[data-layout="beauty"]{
+  background-image:radial-gradient(
+    ellipse 38% 31% at 51% 59%,
+    rgba(244,139,103,.68) 0%,
+    rgba(244,139,103,.48) 54%,
+    rgba(244,139,103,0) 100%
+  )!important
+}
+
+/* Creative Explorations — brighter, fuller marker strokes under each section title. */
+#exploration-groups .group-head h3{
+  position:relative!important;isolation:isolate!important;display:inline-block!important;max-width:100%
+}
+#exploration-groups .group-head h3::after{
+  position:absolute!important;z-index:-1!important;left:-.035em!important;right:-.045em!important;
+  bottom:.055em!important;width:auto!important;height:.38em!important;margin:0!important;
+  clip-path:polygon(0 43%,7% 22%,22% 31%,39% 10%,56% 23%,74% 7%,88% 17%,100% 0,97% 48%,87% 60%,71% 53%,55% 76%,39% 63%,23% 88%,9% 76%,2% 100%)!important;
+  border-radius:0!important;opacity:.58!important;transform:rotate(-1.4deg)!important
+}
+#exploration-groups .explore-group:nth-child(1) .group-head h3::after{
+  background:#e87968!important
+}
+#exploration-groups .explore-group[data-group="fashion"] .group-head h3::after{
+  background:#bd9550!important
+}
+#exploration-groups .explore-group[data-group="surreal"] .group-head h3::after{
+  background:#239b91!important
+}
+@media(max-width:700px){
+  #exploration-groups .group-head h3::after{height:.34em!important;opacity:.52!important}
+}
