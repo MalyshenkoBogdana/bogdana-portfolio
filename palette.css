@@ -3319,3 +3319,23 @@ html,body{max-width:100%;overflow-x:clip}
 @media(min-width:701px){
   #exploration-groups .work-grid[data-layout="fashion"] .work-item:nth-child(3){translate:0 27px!important}
 }
+
+
+/* Surreal & Playful — fruit-toned shared wash between the lower works. */
+@media(min-width:701px){
+  #exploration-groups .work-grid[data-layout="surreal"]{
+    position:relative!important;isolation:isolate!important;overflow:visible!important
+  }
+  #exploration-groups .work-grid[data-layout="surreal"]::before{
+    content:""!important;display:block!important;position:absolute!important;z-index:0!important;
+    left:12%!important;top:34%!important;width:78%!important;height:52%!important;
+    pointer-events:none!important;border:0!important;box-shadow:none!important;
+    border-radius:58% 42% 48% 52% / 47% 52% 48% 53%!important;
+    background:
+      radial-gradient(ellipse 48% 39% at 26% 40%,rgba(232,143,151,.34),transparent 82%),
+      radial-gradient(ellipse 43% 34% at 63% 59%,rgba(239,199,111,.32),transparent 83%),
+      radial-gradient(ellipse 41% 32% at 84% 35%,rgba(108,177,165,.24),transparent 84%),
+      linear-gradient(106deg,rgba(234,171,162,.08),rgba(236,196,131,.2) 49%,rgba(125,183,169,.1))!important;
+    transform:rotate(-7deg)!important;filter:blur(13px)!important;opacity:.96!important
+  }
+}
