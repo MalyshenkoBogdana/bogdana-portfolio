@@ -3497,3 +3497,12 @@ html,body{max-width:100%;overflow-x:clip}
     left:-8%!important;top:88%!important;width:116%!important;height:16px!important;opacity:.72!important
   }
 }
+
+
+/* SURREAL & PLAYFUL — remove the two newly added strokes beside Lemon Hotel. */
+@media(min-width:1000px){
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(4)::before,
+  #exploration-groups .work-grid[data-layout="surreal"] .work-item:nth-child(4)::after{
+    content:none!important;display:none!important;background:none!important
+  }
+}
