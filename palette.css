@@ -3307,3 +3307,9 @@ html,body{max-width:100%;overflow-x:clip}
     translate:0 12px!important
   }
 }
+
+
+/* Dior bag — final desktop offset: 18px below its original position. */
+@media(min-width:701px){
+  #exploration-groups .work-grid[data-layout="fashion"] .work-item:nth-child(3){translate:0 18px!important}
+}
