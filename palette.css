@@ -3506,3 +3506,41 @@ html,body{max-width:100%;overflow-x:clip}
     content:none!important;display:none!important;background:none!important
   }
 }
+
+
+/* LUXURY JEWELRY — restore the complete pre-today pearl-silver and white-gold backdrop. */
+#selected-projects .project-jewelry::before{
+  background:
+    radial-gradient(ellipse 35% 15% at 21% 30%,rgba(183,171,180,.37) 0%,rgba(183,171,180,.24) 48%,transparent 88%),
+    radial-gradient(ellipse 29% 12% at 73% 47%,rgba(222,199,165,.32) 0%,rgba(222,199,165,.2) 47%,transparent 86%),
+    radial-gradient(ellipse 40% 14% at 56% 76%,rgba(191,185,190,.34) 0%,rgba(191,185,190,.21) 50%,transparent 88%)!important
+}
+#selected-projects .project-jewelry .carousel-track::before{
+  content:none!important;display:none!important
+}
+#selected-projects .project-jewelry .slide,
+#selected-projects .project-jewelry .slide.is-active{z-index:auto!important}
+@media(max-width:700px){
+  #selected-projects .project-jewelry::before{
+    background:
+      radial-gradient(ellipse 38% 15% at 18% 30%,rgba(183,171,180,.3) 0%,rgba(183,171,180,.2) 48%,transparent 88%),
+      radial-gradient(ellipse 30% 12% at 77% 48%,rgba(222,199,165,.27) 0%,rgba(222,199,165,.17) 47%,transparent 86%),
+      radial-gradient(ellipse 44% 14% at 53% 77%,rgba(191,185,190,.28) 0%,rgba(191,185,190,.18) 50%,transparent 88%)!important
+  }
+}
+
+/* FASHION & OBJECTS — restore the original shared backdrop colors. */
+@media(min-width:1000px){
+  #exploration-groups .explore-group[data-group="fashion"]::before{
+    background:
+      radial-gradient(ellipse 43% 31% at 17% 24%,rgba(190,151,91,.4),transparent 78%),
+      radial-gradient(ellipse 39% 28% at 78% 27%,rgba(165,113,120,.3),transparent 78%),
+      radial-gradient(ellipse 39% 27% at 19% 77%,rgba(204,177,137,.31),transparent 80%),
+      radial-gradient(ellipse 47% 30% at 82% 77%,rgba(111,137,164,.52),transparent 81%)!important
+  }
+}
+
+/* SURREAL & PLAYFUL — remove the horizontal connecting brush. */
+#exploration-groups .explore-group[data-group="surreal"]::after{
+  content:none!important;display:none!important;background:none!important
+}
