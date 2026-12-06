@@ -3780,3 +3780,32 @@ html,body{max-width:100%;overflow-x:clip}
 @media(max-width:700px){
   #exploration-groups .group-head h3::after{height:2px!important;bottom:-.13em!important}
 }
+
+
+/* Logo lockup — return AI CREATOR to a straight label, top-aligned with Bogdana M. */
+.brand-lockup{
+  display:flex!important;align-items:flex-start!important;gap:9px!important;
+  padding-top:0!important;line-height:1!important
+}
+.brand-lockup .brand-name{line-height:1!important}
+.brand-lockup .brand-role{
+  position:static!important;display:inline-block!important;margin:2px 0 0!important;
+  line-height:1!important;white-space:nowrap
+}
+.footer-logo-lockup{
+  display:inline-flex!important;align-items:flex-start!important;gap:9px!important;
+  line-height:1!important
+}
+.footer-logo-lockup .footer-brand{
+  display:inline-block!important;line-height:1!important
+}
+.footer-logo-lockup .brand-role{
+  display:inline-block!important;margin:2px 0 0!important;line-height:1!important;
+  white-space:nowrap
+}
+.brand-role-arc{display:none!important}
+@media(max-width:700px){
+  .brand-lockup{gap:7px!important}
+  .footer-logo-lockup{gap:7px!important}
+  .brand-lockup .brand-role,.footer-logo-lockup .brand-role{margin-top:1px!important}
+}
