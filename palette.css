@@ -3691,3 +3691,21 @@ html,body{max-width:100%;overflow-x:clip}
   clip-path:polygon(12% 12%,34% 3%,55% 11%,73% 0,91% 17%,100% 38%,91% 58%,98% 77%,78% 96%,55% 88%,35% 100%,16% 84%,0 68%,8% 47%,0 29%)!important;
   transform:rotate(-7deg)!important;opacity:.58!important
 }
+
+
+/* SURREAL & PLAYFUL — replace the underline with a marker highlight behind the title text. */
+#exploration-groups .explore-group[data-group="surreal"] .group-head h3::before{
+  content:none!important;display:none!important
+}
+#exploration-groups .explore-group[data-group="surreal"] .group-head h3::after{
+  left:-.035em!important;right:-.045em!important;bottom:.12em!important;
+  width:auto!important;height:.52em!important;margin:0!important;
+  z-index:-1!important;opacity:.42!important;transform:rotate(-1.8deg)!important;
+  clip-path:polygon(0 24%,8% 12%,22% 19%,36% 4%,51% 15%,66% 0,81% 11%,100% 3%,97% 78%,85% 91%,70% 78%,54% 100%,39% 83%,25% 96%,10% 82%,2% 94%)!important;
+  background:#27aaa0!important
+}
+@media(max-width:700px){
+  #exploration-groups .explore-group[data-group="surreal"] .group-head h3::after{
+    bottom:.1em!important;height:.48em!important;opacity:.38!important
+  }
+}
