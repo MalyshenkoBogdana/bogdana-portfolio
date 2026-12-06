@@ -3893,8 +3893,11 @@ html,body{max-width:100%;overflow-x:clip}
   background:rgba(169,79,104,.24)!important
 }
 #exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
-  background:rgba(181,139,69,.23)!important
+  background:linear-gradient(105deg,rgba(184,161,124,.42),rgba(82,111,147,.34))!important
 }
 #exploration-groups .explore-group[data-group="surreal"] .group-head h3::before{
-  background:rgba(201,126,75,.24)!important
+  background:rgba(37,185,176,.24)!important
+}
+#exploration-groups .explore-group[data-group="surreal"] .group-head h3::after{
+  content:none!important;display:none!important
 }
