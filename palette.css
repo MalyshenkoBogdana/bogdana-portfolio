@@ -3667,3 +3667,12 @@ html,body{max-width:100%;overflow-x:clip}
   #exploration-groups .group-head h3::after{height:.15em!important}
   #exploration-groups .group-head h3::before{height:.045em!important}
 }
+
+
+/* FASHION & OBJECTS — remove only the two marked horizontal accents. */
+@media(min-width:701px){
+  #exploration-groups .work-grid[data-layout="fashion"]::before,
+  #exploration-groups .work-grid[data-layout="fashion"]::after{
+    content:none!important;display:none!important;background:none!important;border:0!important
+  }
+}
