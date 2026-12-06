@@ -3676,3 +3676,18 @@ html,body{max-width:100%;overflow-x:clip}
     content:none!important;display:none!important;background:none!important;border:0!important
   }
 }
+
+
+/* BEAUTY & PRODUCT — restore the orange spot as a solid background shape. */
+#exploration-groups .work-grid[data-layout="beauty"]{
+  background-image:none!important
+}
+#exploration-groups .work-grid[data-layout="beauty"]::before{
+  content:""!important;display:block!important;position:absolute!important;z-index:-1!important;
+  left:59%!important;top:16%!important;width:39%!important;height:72%!important;
+  pointer-events:none!important;border:0!important;box-shadow:none!important;
+  background:#f29a78!important;
+  border-radius:52% 48% 61% 39% / 39% 47% 53% 61%!important;
+  clip-path:polygon(12% 12%,34% 3%,55% 11%,73% 0,91% 17%,100% 38%,91% 58%,98% 77%,78% 96%,55% 88%,35% 100%,16% 84%,0 68%,8% 47%,0 29%)!important;
+  transform:rotate(-7deg)!important;opacity:.58!important
+}
