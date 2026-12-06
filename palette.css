@@ -3862,3 +3862,11 @@ html,body{max-width:100%;overflow-x:clip}
 #exploration-groups .explore-group[data-group="surreal"] .group-head h3::before{
   background:rgba(22,142,132,.23)!important
 }
+
+
+/* Match the hero description and exploration descriptor in one typographic style. */
+.hero-bottom p,#creative-explorations .explore-intro::after{
+  font-family:var(--sans)!important;font-size:clamp(14px,1.05vw,17px)!important;
+  font-weight:400!important;line-height:1.4!important;letter-spacing:0!important;
+  color:var(--ink)!important
+}
