@@ -93,7 +93,7 @@ function openVideo(video){lightboxTrigger=video;lightboxVideo.controls=true;ligh
 lightboxClose.addEventListener('click',()=>lightbox.close());
 lightbox.addEventListener('click',event=>{if(event.target===lightbox)lightbox.close()});
 lightbox.addEventListener('close',()=>{lightboxImage.removeAttribute('src');lightboxVideo.pause();lightboxVideo.removeAttribute('src');lightboxVideo.load();lightboxVideo.controls=true;const trigger=lightboxTrigger;if(trigger){trigger.classList.add('lightbox-return-focus');trigger.addEventListener('blur',()=>trigger.classList.remove('lightbox-return-focus'),{once:true});trigger.focus({preventScroll:true})}lightboxTrigger=null});
-const videoPreloadObserver='IntersectionObserver' in window?new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){const video=entry.target;video.preload='metadata';video.load();videoPreloadObserver.unobserve(video)}}),{rootMargin:'500px 0px'}):null;
+const videoPreloadObserver='IntersectionObserver' in window?new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){const video=entry.target;video.preload='metadata';video.load();videoPreloadObserver.unobserve(video)}}),{rootMargin:'120px 0px'}):null;
 function makePlaceholder(title,kind,bg){
   const box=document.createElement('div');box.className='asset-placeholder';box.style.setProperty('--slot',bg);
   const copy=document.createElement('div');copy.className='placeholder-copy';
@@ -118,7 +118,6 @@ function makeMedia(title,kind,bg,key){
         const work=frame.closest('.work-item');
         work?.style.setProperty('--media-ratio',`${video.videoWidth} / ${video.videoHeight}`)
       }
-      if(video.paused)video.currentTime=Math.max(video.duration-.06,0)
     });
     video.addEventListener('play',()=>{document.querySelectorAll('.portfolio-video').forEach(other=>{if(other!==video)other.pause()});frame.classList.add('is-playing');updateToggle()});
     video.addEventListener('pause',()=>{frame.classList.remove('is-playing');updateToggle()});
@@ -126,7 +125,7 @@ function makeMedia(title,kind,bg,key){
     toggle.addEventListener('click',()=>{if(video.paused){video.muted=false;if(video.currentTime>=video.duration-.2)video.currentTime=0;video.play().catch(()=>updateToggle())}else video.pause()});
     frame.append(video,toggle);return frame;
   }
-  const image=document.createElement('img');image.className='portfolio-image';image.src=source;image.alt=title;image.loading=(key.startsWith('jewelry|')||key==='fashion|HERO / Model + Outfit')?'eager':'lazy';image.fetchPriority=key.startsWith('jewelry|')||key==='fashion|HERO / Model + Outfit'?'high':'auto';image.decoding=key.startsWith('jewelry|')?'sync':'async';if(key.startsWith('jewelry|'))image.decode().catch(()=>{});image.tabIndex=0;image.setAttribute('role','button');image.setAttribute('aria-label',`${title} — open full-size image`);image.addEventListener('click',()=>openImage(image));image.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();const slide=image.closest('.slide');if(slide&&!slide.classList.contains('is-active'))slide.click();else openImage(image)}});return image;
+  const image=document.createElement('img');image.className='portfolio-image';image.src=source;image.alt=title;const priorityImage=key==='jewelry|Photo 02'||key==='fashion|HERO / Model + Outfit';image.loading=priorityImage?'eager':'lazy';image.fetchPriority=priorityImage?'high':'auto';image.decoding='async';image.tabIndex=0;image.setAttribute('role','button');image.setAttribute('aria-label',`${title} — open full-size image`);image.addEventListener('click',()=>openImage(image));image.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();const slide=image.closest('.slide');if(slide&&!slide.classList.contains('is-active'))slide.click();else openImage(image)}});return image;
 }
 const carousels=[];
 document.querySelectorAll('.project').forEach(project=>{
@@ -142,7 +141,7 @@ document.querySelectorAll('.project').forEach(project=>{
   if(isJewelry&&slideElements.length>1){
     headClone=slideElements[slideElements.length-1].cloneNode(true);
     tailClone=slideElements[0].cloneNode(true);
-    [headClone,tailClone].forEach(clone=>{clone.classList.add('is-loop-clone');clone.setAttribute('aria-hidden','true');clone.querySelectorAll('button,[tabindex]').forEach(el=>el.setAttribute('tabindex','-1'));clone.querySelectorAll('video').forEach(video=>{video.pause();video.preload='none'});clone.querySelector('img')?.decode().catch(()=>{})});
+    [headClone,tailClone].forEach(clone=>{clone.classList.add('is-loop-clone');clone.setAttribute('aria-hidden','true');clone.querySelectorAll('button,[tabindex]').forEach(el=>el.setAttribute('tabindex','-1'));clone.querySelectorAll('video').forEach(video=>{video.pause();video.preload='none'});/* defer clone image decoding until it is actually displayed */});
     track.prepend(headClone);track.append(tailClone);
   }
   function updateActive(){
