@@ -3628,3 +3628,42 @@ html,body{max-width:100%;overflow-x:clip}
 @media(max-width:700px){
   #exploration-groups .group-head h3::after{height:.34em!important;opacity:.52!important}
 }
+
+
+/* SURREAL & PLAYFUL — clearer single-color geometry in the open right-hand area. */
+@media(min-width:1000px){
+  #exploration-groups .explore-group[data-group="surreal"]::after{
+    right:-3%!important;top:52%!important;width:44%!important;height:26%!important;
+    background:#c9ad58!important;opacity:.58!important;
+    clip-path:polygon(0 39%,9% 25%,22% 29%,35% 11%,49% 22%,62% 5%,75% 14%,89% 0,100% 13%,97% 39%,87% 51%,75% 43%,63% 66%,50% 56%,38% 78%,25% 67%,13% 91%,4% 74%)!important;
+    transform:rotate(-3deg)!important
+  }
+}
+
+/* Creative Explorations — expressive, layered marker underlines with more presence. */
+#exploration-groups .group-head h3{
+  position:relative!important;isolation:isolate!important;display:inline-block!important;max-width:100%
+}
+#exploration-groups .group-head h3::after{
+  left:-.01em!important;right:-.025em!important;bottom:-.14em!important;
+  width:auto!important;height:.17em!important;margin:0!important;opacity:.92!important;
+  clip-path:polygon(0 48%,8% 22%,24% 32%,42% 7%,58% 26%,76% 4%,91% 20%,100% 0,97% 58%,84% 76%,67% 60%,51% 90%,36% 68%,21% 100%,8% 79%,2% 100%)!important;
+  transform:rotate(-1.4deg)!important
+}
+#exploration-groups .group-head h3::before{
+  content:""!important;position:absolute!important;z-index:-1!important;
+  left:7%!important;bottom:-.23em!important;width:61%!important;height:.055em!important;
+  background:currentColor!important;opacity:.5!important;
+  clip-path:polygon(0 54%,17% 19%,38% 47%,62% 4%,81% 36%,100% 0,96% 78%,70% 56%,48% 100%,23% 68%,3% 91%)!important;
+  transform:rotate(.7deg)!important;pointer-events:none!important
+}
+#exploration-groups .explore-group:nth-child(1) .group-head h3::after{background:#df6f5e!important}
+#exploration-groups .explore-group:nth-child(1) .group-head h3::before{color:#df6f5e!important}
+#exploration-groups .explore-group[data-group="fashion"] .group-head h3::after{background:#b58b45!important}
+#exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{color:#b58b45!important}
+#exploration-groups .explore-group[data-group="surreal"] .group-head h3::after{background:#168e84!important}
+#exploration-groups .explore-group[data-group="surreal"] .group-head h3::before{color:#168e84!important}
+@media(max-width:700px){
+  #exploration-groups .group-head h3::after{height:.15em!important}
+  #exploration-groups .group-head h3::before{height:.045em!important}
+}
