@@ -3709,3 +3709,14 @@ html,body{max-width:100%;overflow-x:clip}
     bottom:.1em!important;height:.48em!important;opacity:.38!important
   }
 }
+
+
+/* SURREAL & PLAYFUL — restore the pre-today background geometry exactly. */
+@media(min-width:1000px){
+  #exploration-groups .explore-group[data-group="surreal"]::after{
+    right:-2%!important;top:56%!important;width:39%!important;height:22%!important;
+    background:#d9bd65!important;opacity:.42!important;
+    clip-path:polygon(7% 18%,34% 3%,58% 13%,81% 0,100% 24%,87% 46%,98% 68%,67% 74%,51% 100%,23% 82%,0 60%)!important;
+    transform:rotate(-4deg)!important
+  }
+}
