@@ -3870,3 +3870,31 @@ html,body{max-width:100%;overflow-x:clip}
   font-weight:400!important;line-height:1.4!important;letter-spacing:0!important;
   color:var(--ink)!important
 }
+
+
+/* Match the exploration descriptor exactly to the hero description typography. */
+.hero-bottom p,#creative-explorations .explore-intro::after{
+  font-family:"Space Grotesk",Arial,sans-serif!important;
+  font-size:clamp(14px,1.05vw,17px)!important;font-weight:400!important;
+  line-height:1.4!important;letter-spacing:normal!important;color:var(--ink)!important
+}
+#creative-explorations .explore-intro::after{
+  font-family:"Space Grotesk",Arial,sans-serif!important;
+  font-size:clamp(14px,1.05vw,17px)!important;font-weight:400!important;
+  line-height:1.4!important;letter-spacing:normal!important;color:var(--ink)!important
+}
+
+/* Keep the colored title blocks full-width and align their lower edge to the text. */
+#exploration-groups .group-head h3::before{
+  top:auto!important;bottom:.02em!important;height:.82em!important;
+  left:-.045em!important;right:-.055em!important;clip-path:none!important
+}
+#exploration-groups .explore-group:nth-child(1) .group-head h3::before{
+  background:rgba(169,79,104,.24)!important
+}
+#exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
+  background:rgba(181,139,69,.23)!important
+}
+#exploration-groups .explore-group[data-group="surreal"] .group-head h3::before{
+  background:rgba(201,126,75,.24)!important
+}
