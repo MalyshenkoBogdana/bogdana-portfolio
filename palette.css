@@ -4105,3 +4105,20 @@ html[lang="uk"] .explore-intro::after{content:"ШІ-РЕЖИСУРА / ВІЗУ�
 html[lang="uk"] .explore-group:nth-child(1) .group-head::after{content:"ВІЗУАЛЬНИЙ ЕКСПЕРИМЕНТ / 01"}
 html[lang="uk"] .explore-group[data-group="fashion"] .group-head::after{content:"ОБРАЗ / ФОРМА / РУХ / 02"}
 html[lang="uk"] .explore-group[data-group="surreal"] .group-head::after{content:"ТВОРЧИЙ ПОШУК / 03"}
+
+
+/* English Fashion Editorial: restore the pre-Dec-13 backdrop shape and placement. */
+html[lang="en"] #selected-projects .project-fashion .carousel::before{
+  width:112%!important;height:122%!important;left:7%!important;top:-13%!important;
+  background:#e6e1d7!important;
+  border-radius:46% 54% 61% 39% / 43% 39% 61% 57%!important;
+  transform:rotate(-8deg)!important;filter:none!important
+}
+@media(max-width:700px){
+  html[lang="en"] #selected-projects .project-fashion .carousel::before{
+    width:120%!important;height:100%!important;left:-10%!important;top:0!important;
+    background:#e6e1d7!important;
+    border-radius:46% 54% 61% 39% / 43% 39% 61% 57%!important;
+    transform:rotate(-7deg)!important;filter:none!important
+  }
+}
