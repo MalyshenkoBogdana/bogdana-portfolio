@@ -3949,7 +3949,7 @@ html,body{max-width:100%;overflow-x:clip}
 /* Dec 13 follow-up: preserve the existing Surreal wash; add only restrained flat geometry. */
 #exploration-groups .work-grid[data-layout="surreal"]{
   background-color:transparent!important;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 900'%3E%3Cpolygon points='-20,400 100,330 220,370 205,475 92,525 -30,490' fill='%23DDAA83' fill-opacity='.25'/%3E%3Cpolygon points='790,650 900,570 1010,600 1080,700 1020,820 895,850 795,760' fill='%23D0AD69' fill-opacity='.32'/%3E%3Cpolygon points='890,565 1015,505 1125,550 1080,700 1010,600' fill='%238399B0' fill-opacity='.30'/%3E%3Cpolygon points='930,720 1020,635 1130,675 1190,780 1090,875 980,850' fill='%237CB5AE' fill-opacity='.24'/%3E%3C/svg%3E")!important;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 900'%3E%3Cpolygon points='-20,790 100,700 220,740 205,845 92,895 -30,860' fill='%23DDAA83' fill-opacity='.25'/%3E%3Cpolygon points='790,650 900,570 1010,600 1080,700 1020,820 895,850 795,760' fill='%23D0AD69' fill-opacity='.32'/%3E%3Cpolygon points='940,805 1065,725 1185,770 1150,890 1035,860' fill='%238399B0' fill-opacity='.30'/%3E%3Cpolygon points='930,720 1020,635 1130,675 1190,780 1090,875 980,850' fill='%237CB5AE' fill-opacity='.24'/%3E%3C/svg%3E")!important;
   background-repeat:no-repeat!important;background-position:center!important;background-size:100% 100%!important
 }
 
