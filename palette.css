@@ -4038,3 +4038,9 @@ html,body{max-width:100%;overflow-x:clip}
       radial-gradient(ellipse 35% 14% at 78% 48%,rgba(177,179,183,.35) 0%,rgba(177,179,183,.21) 49%,transparent 89%)!important
   }
 }
+
+
+/* Fashion & Objects — refined sea-glass highlight. */
+#exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
+  background:rgba(55,139,143,.42)!important
+}
