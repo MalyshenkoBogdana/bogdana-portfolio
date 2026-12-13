@@ -4108,17 +4108,29 @@ html[lang="uk"] .explore-group[data-group="surreal"] .group-head::after{content:
 
 
 /* English Fashion Editorial: restore the pre-Dec-13 backdrop shape and placement. */
-html[lang="en"] #selected-projects .project-fashion .carousel::before{
+#selected-projects .project-fashion .carousel::before{
   width:112%!important;height:122%!important;left:7%!important;top:-13%!important;
   background:#e6e1d7!important;
   border-radius:46% 54% 61% 39% / 43% 39% 61% 57%!important;
   transform:rotate(-8deg)!important;filter:none!important
 }
 @media(max-width:700px){
-  html[lang="en"] #selected-projects .project-fashion .carousel::before{
+  #selected-projects .project-fashion .carousel::before{
     width:120%!important;height:100%!important;left:-10%!important;top:0!important;
     background:#e6e1d7!important;
     border-radius:46% 54% 61% 39% / 43% 39% 61% 57%!important;
     transform:rotate(-7deg)!important;filter:none!important
+  }
+}
+
+
+/* SURREAL & PLAYFUL — continue the same flat facets through and just past the section divider. */
+@media(min-width:701px){
+  #exploration-groups .work-grid[data-layout="surreal"]{
+    position:relative!important;z-index:1!important;isolation:isolate!important;overflow:visible!important;
+    padding-bottom:clamp(120px,12vw,170px)!important;
+    margin-bottom:clamp(-170px,-12vw,-120px)!important;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 1560'%3E%3Cpolygon points='-20,790 100,700 220,740 205,845 92,895 -30,860' fill='%23DDAA83' fill-opacity='.25'/%3E%3Cpolygon points='790,1100 900,1020 1010,1050 1080,1150 1020,1270 895,1300 795,1210' fill='%23D0AD69' fill-opacity='.32'/%3E%3Cpolygon points='940,1255 1065,1175 1185,1220 1150,1340 1035,1310' fill='%238399B0' fill-opacity='.30'/%3E%3Cpolygon points='930,1170 1020,1085 1130,1125 1190,1230 1090,1325 980,1300' fill='%237CB5AE' fill-opacity='.24'/%3E%3Cpolygon points='895,1300 1020,1270 1065,1335 1035,1410 960,1460 875,1390' fill='%23D0AD69' fill-opacity='.32'/%3E%3Cpolygon points='980,1300 1090,1325 1135,1390 1105,1505 1035,1485 960,1460 1035,1410 1065,1335' fill='%237CB5AE' fill-opacity='.24'/%3E%3Cpolygon points='1035,1310 1150,1340 1195,1400 1180,1510 1120,1560 1035,1485 960,1460 1035,1410' fill='%238399B0' fill-opacity='.30'/%3E%3C/svg%3E")!important;
+    background-repeat:no-repeat!important;background-position:center top!important;background-size:100% auto!important
   }
 }
