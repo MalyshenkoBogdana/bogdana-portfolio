@@ -4147,3 +4147,14 @@ html[lang="uk"] .explore-group[data-group="surreal"] .group-head::after{content:
     clip-path:none!important;transform:none!important
   }
 }
+
+
+/* Fashion Editorial backdrop: reach the right edge at every viewport width. */
+#selected-projects .project-fashion .carousel::before{
+  width:calc(100vw + 20%)!important
+}
+@media(max-width:700px){
+  #selected-projects .project-fashion .carousel::before{
+    width:calc(100vw + 20%)!important
+  }
+}
