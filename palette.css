@@ -3976,3 +3976,18 @@ html,body{max-width:100%;overflow-x:clip}
 #selected-projects .project-jewelry::before{
   left:calc(50% - 65vw)!important;width:130vw!important;max-width:none!important
 }
+
+
+/* Fashion & Objects: keep the cool wash's height and tone, extend it rightward. */
+#exploration-groups .explore-group[data-group="fashion"]::before{
+  background:
+    radial-gradient(ellipse 43% 31% at 17% 24%,rgba(190,151,91,.4),transparent 78%),
+    radial-gradient(ellipse 39% 28% at 78% 27%,rgba(165,113,120,.3),transparent 78%),
+    radial-gradient(ellipse 39% 27% at 19% 77%,rgba(204,177,137,.31),transparent 80%),
+    radial-gradient(ellipse 63% 30% at 88% 77%,rgba(111,137,164,.52),transparent 81%)!important
+}
+
+/* Replace the moody blue-gray title swash with a brighter champagne accent. */
+#exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
+  background:rgba(214,178,104,.42)!important
+}
