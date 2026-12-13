@@ -4017,3 +4017,9 @@ html,body{max-width:100%;overflow-x:clip}
 #exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
   background:rgba(239,225,196,.78)!important
 }
+
+
+/* Fashion & Objects — brighter warm ivory highlight. */
+#exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
+  background:rgba(255,242,207,.96)!important
+}
