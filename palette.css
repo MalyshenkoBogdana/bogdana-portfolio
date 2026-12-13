@@ -3943,22 +3943,36 @@ html,body{max-width:100%;overflow-x:clip}
     radial-gradient(ellipse 18% 26% at 14% 86%,rgba(40,85,245,.12),transparent 78%)!important
 }
 
-/* Overlapping flat facets carry the Surreal composition into both open corners. */
-#exploration-groups .work-grid[data-layout="surreal"]::before{
-  content:""!important;display:block!important;position:absolute!important;z-index:-1!important;
-  left:-3%!important;top:26%!important;width:32%!important;height:34%!important;
-  pointer-events:none!important;border:0!important;border-radius:0!important;
-  background:rgba(218,177,121,.62)!important;
-  clip-path:polygon(9% 16%,39% 0,63% 17%,100% 8%,89% 47%,100% 79%,64% 100%,33% 81%,0 94%,13% 53%)!important;
-  filter:drop-shadow(30px -17px 0 rgba(221,147,132,.54)) drop-shadow(56px 15px 0 rgba(115,174,169,.48))!important;
-  transform:rotate(-9deg)!important;opacity:1!important
+
+
+
+/* Dec 13 follow-up: preserve the existing Surreal wash; add only restrained flat geometry. */
+#exploration-groups .work-grid[data-layout="surreal"]{
+  background-color:transparent!important;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 900'%3E%3Cpolygon points='-20,400 100,330 220,370 205,475 92,525 -30,490' fill='%23DDAA83' fill-opacity='.25'/%3E%3Cpolygon points='790,650 900,570 1010,600 1080,700 1020,820 895,850 795,760' fill='%23D0AD69' fill-opacity='.32'/%3E%3Cpolygon points='890,565 1015,505 1125,550 1080,700 1010,600' fill='%238399B0' fill-opacity='.30'/%3E%3Cpolygon points='930,720 1020,635 1130,675 1190,780 1090,875 980,850' fill='%237CB5AE' fill-opacity='.24'/%3E%3C/svg%3E")!important;
+  background-repeat:no-repeat!important;background-position:center!important;background-size:100% 100%!important
 }
-#exploration-groups .work-grid[data-layout="surreal"]::after{
-  content:""!important;display:block!important;position:absolute!important;z-index:-1!important;
-  right:-2%!important;bottom:1%!important;width:35%!important;height:32%!important;
-  pointer-events:none!important;border:0!important;border-radius:0!important;
-  background:rgba(105,137,161,.58)!important;
-  clip-path:polygon(0 25%,28% 4%,53% 19%,83% 0,100% 29%,85% 57%,96% 89%,62% 100%,36% 82%,8% 98%,17% 61%)!important;
-  filter:drop-shadow(-32px 16px 0 rgba(218,170,117,.58)) drop-shadow(-56px -12px 0 rgba(238,158,142,.48))!important;
-  transform:rotate(8deg)!important;opacity:1!important
+
+/* Extend the existing Fashion Editorial wash farther to the right without recoloring it. */
+#selected-projects .project-fashion .carousel::before{
+  width:170%!important;left:7%!important
+}
+@media(max-width:700px){
+  #selected-projects .project-fashion .carousel::before{width:138%!important;left:7%!important}
+}
+
+/* A single clear blue-gray highlight replaces the muddy gold-blue mix. */
+#exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
+  background:rgba(119,143,168,.34)!important
+}
+
+/* Match the descriptor to the hero copy's actual font metrics. */
+#creative-explorations .explore-intro::after{
+  font:400 17px/1.45 "Space Grotesk",Arial,sans-serif!important;
+  letter-spacing:0!important;text-transform:none!important;color:var(--ink)!important
+}
+
+/* Overscan the existing Jewelry background beyond the left edge; preserve all pigment values. */
+#selected-projects .project-jewelry::before{
+  left:calc(50% - 65vw)!important;width:130vw!important;max-width:none!important
 }
