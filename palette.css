@@ -3991,3 +3991,23 @@ html,body{max-width:100%;overflow-x:clip}
 #exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
   background:rgba(214,178,104,.42)!important
 }
+
+
+/* Use a real paragraph for the exploration descriptor so its typography matches the hero copy. */
+#creative-explorations .explore-intro::after{
+  content:none!important;display:none!important
+}
+.hero-bottom p,#creative-explorations .explore-descriptor{
+  font-family:var(--sans)!important;
+  font-size:calc(1em + 1px)!important;
+  font-weight:400!important;
+  line-height:1.45!important;
+  letter-spacing:normal!important;
+  color:var(--ink)!important
+}
+#creative-explorations .explore-descriptor{
+  position:absolute;right:2%;bottom:7%;margin:0
+}
+@media(max-width:700px){
+  #creative-explorations .explore-descriptor{right:0;bottom:-22px}
+}
