@@ -4050,3 +4050,9 @@ html,body{max-width:100%;overflow-x:clip}
 #exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
   background:rgba(52,104,171,.48)!important
 }
+
+
+/* Fashion & Objects — soften the sapphire toward cornflower blue. */
+#exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
+  background:rgba(77,122,177,.42)!important
+}
