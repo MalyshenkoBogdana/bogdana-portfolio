@@ -4069,3 +4069,12 @@ html,body{max-width:100%;overflow-x:clip}
     clip-path:none!important;transform:none!important
   }
 }
+
+
+/* Fashion Editorial — extend the existing blue-gray wash into the marked lower-right area. */
+@media(min-width:701px){
+  #selected-projects .project-fashion .carousel::before{
+    width:170%!important;height:164%!important;left:7%!important;top:-12%!important;
+    background:radial-gradient(ellipse 78% 61% at 73% 78%,rgba(111,137,164,.52) 0%,rgba(111,137,164,.3) 52%,transparent 86%)!important
+  }
+}
