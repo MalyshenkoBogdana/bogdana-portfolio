@@ -4044,3 +4044,9 @@ html,body{max-width:100%;overflow-x:clip}
 #exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
   background:rgba(55,139,143,.42)!important
 }
+
+
+/* Fashion & Objects — elegant sapphire blue title highlight. */
+#exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
+  background:rgba(52,104,171,.48)!important
+}
