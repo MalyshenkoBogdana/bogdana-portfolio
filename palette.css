@@ -4023,3 +4023,18 @@ html,body{max-width:100%;overflow-x:clip}
 #exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
   background:rgba(255,242,207,.96)!important
 }
+
+
+/* Remove the marked yellow wash from the left of the Luxury Jewelry carousel only. */
+#selected-projects .project-jewelry::before{
+  background:
+    radial-gradient(ellipse 35% 14% at 76% 48%,rgba(177,179,183,.42) 0%,rgba(177,179,183,.25) 49%,transparent 89%),
+    radial-gradient(ellipse 42% 15% at 43% 76%,rgba(214,187,137,.38) 0%,rgba(214,187,137,.22) 48%,transparent 89%)!important
+}
+@media(max-width:700px){
+  #selected-projects .project-jewelry::before{
+    background:
+      radial-gradient(ellipse 35% 14% at 78% 48%,rgba(177,179,183,.35) 0%,rgba(177,179,183,.21) 49%,transparent 89%),
+      radial-gradient(ellipse 42% 15% at 45% 76%,rgba(214,187,137,.32) 0%,rgba(214,187,137,.19) 48%,transparent 89%)!important
+  }
+}
