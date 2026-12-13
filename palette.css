@@ -3901,3 +3901,64 @@ html,body{max-width:100%;overflow-x:clip}
 #exploration-groups .explore-group[data-group="surreal"] .group-head h3::after{
   content:none!important;display:none!important
 }
+
+
+/* Focused visual refinements requested Dec 13. */
+#creative-explorations .explore-intro::after{
+  font-family:"Space Grotesk",Arial,sans-serif!important;
+  font-size:calc(1em + 1px)!important;font-weight:400!important;
+  line-height:1.45!important;letter-spacing:normal!important;color:var(--ink)!important
+}
+
+/* Keep the Fashion highlight clearly split between champagne gold and blue-gray. */
+#exploration-groups .explore-group[data-group="fashion"] .group-head h3::before{
+  background:linear-gradient(100deg,
+    rgba(195,158,91,.42) 0 64%,
+    rgba(101,132,163,.42) 64% 100%)!important
+}
+
+/* Continue the existing Fragrance wave beyond the left viewport edge. */
+#selected-projects .project-fragrance::before{
+  left:calc(50% - 50vw - 7vw)!important;
+  width:107vw!important
+}
+@media(max-width:700px){
+  #selected-projects .project-fragrance::before{
+    left:calc(50% - 50vw - 5vw)!important;
+    width:105vw!important
+  }
+}
+
+/* Let the existing Fashion wash reach farther into the open right side. */
+@media(min-width:701px){
+  #selected-projects .project-fashion .carousel::before{
+    width:138%!important;left:7%!important
+  }
+}
+
+/* Replace the warm coral glow in the dark contact/footer block with champagne. */
+#contact::before{
+  background:
+    radial-gradient(ellipse 24% 34% at 83% 30%,rgba(193,168,125,.2),transparent 76%),
+    radial-gradient(ellipse 18% 26% at 14% 86%,rgba(40,85,245,.12),transparent 78%)!important
+}
+
+/* Overlapping flat facets carry the Surreal composition into both open corners. */
+#exploration-groups .work-grid[data-layout="surreal"]::before{
+  content:""!important;display:block!important;position:absolute!important;z-index:-1!important;
+  left:-3%!important;top:26%!important;width:32%!important;height:34%!important;
+  pointer-events:none!important;border:0!important;border-radius:0!important;
+  background:rgba(218,177,121,.62)!important;
+  clip-path:polygon(9% 16%,39% 0,63% 17%,100% 8%,89% 47%,100% 79%,64% 100%,33% 81%,0 94%,13% 53%)!important;
+  filter:drop-shadow(30px -17px 0 rgba(221,147,132,.54)) drop-shadow(56px 15px 0 rgba(115,174,169,.48))!important;
+  transform:rotate(-9deg)!important;opacity:1!important
+}
+#exploration-groups .work-grid[data-layout="surreal"]::after{
+  content:""!important;display:block!important;position:absolute!important;z-index:-1!important;
+  right:-2%!important;bottom:1%!important;width:35%!important;height:32%!important;
+  pointer-events:none!important;border:0!important;border-radius:0!important;
+  background:rgba(105,137,161,.58)!important;
+  clip-path:polygon(0 25%,28% 4%,53% 19%,83% 0,100% 29%,85% 57%,96% 89%,62% 100%,36% 82%,8% 98%,17% 61%)!important;
+  filter:drop-shadow(-32px 16px 0 rgba(218,170,117,.58)) drop-shadow(-56px -12px 0 rgba(238,158,142,.48))!important;
+  transform:rotate(8deg)!important;opacity:1!important
+}
