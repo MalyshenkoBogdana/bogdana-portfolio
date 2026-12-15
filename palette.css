@@ -4180,3 +4180,10 @@ html[lang="uk"] .explore-group[data-group="surreal"] .group-head::after{content:
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 1800'%3E%3Cpolygon points='-20,790 100,700 220,740 205,845 92,895 -30,860' fill='%23DDAA83' fill-opacity='.25'/%3E%3Cpolygon points='790,1100 900,1020 1010,1050 1080,1150 1020,1270 895,1300 795,1210' fill='%23D0AD69' fill-opacity='.32'/%3E%3Cpolygon points='940,1255 1065,1175 1185,1220 1150,1340 1035,1310' fill='%238399B0' fill-opacity='.30'/%3E%3Cpolygon points='930,1170 1020,1085 1130,1125 1190,1230 1090,1325 980,1300' fill='%237CB5AE' fill-opacity='.24'/%3E%3C/svg%3E")!important
   }
 }
+
+/* FASHION EDITORIAL — end the unchanged blue-gray wash at the marked lower level. */
+@media(min-width:701px){
+  #selected-projects .project-fashion .carousel::before{
+    background:radial-gradient(ellipse 78% 39% at 73% 64%,rgba(111,137,164,.52) 0%,rgba(111,137,164,.3) 52%,transparent 86%)!important
+  }
+}
