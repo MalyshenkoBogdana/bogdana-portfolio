@@ -56,4 +56,4 @@
 <path d="M1320 6120c57-30 96-27 146 3l-13 12c-46-19-77-18-124 7-21 11-29-7-9-22z" fill="#4BB5AE" filter="url(#brushEdge)" opacity=".8"/><path d="M1320 6120c57-30 96-27 146 3l-13 12c-46-19-77-18-124 7-21 11-29-7-9-22z" fill="url(#bristleGrain)" opacity=".82"/>
 <g transform="translate(1450 6630)" fill="none" stroke="#D9B66D" stroke-width="2" opacity=".85"><circle r="58" stroke-dasharray="42 25 98 34"/><path d="M-91-22l6-17 6 17 17 6-17 6-6 17-6-17-17-6z" fill="#D98070" stroke="none"/><path d="M28 67l4-12 4 12 12 4-12 4-4 12-4-12-12-4z" fill="#49B7AF" stroke="none"/></g>
 <g transform="translate(380 7160) rotate(-8)" fill="none" stroke="#E7D5AC" stroke-width="2" opacity=".86"><path d="M0-48V-18M0 18V48M-48 0h30M18 0h30M-34-34l21 21M13 13l21 21M34-34 13-13M-13 13l-21 21"/><circle r="13" stroke="#E9A7B6"/></g>
-</g></svg>
+</g></g></svg>
