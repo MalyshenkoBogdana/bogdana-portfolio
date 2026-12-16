@@ -4187,3 +4187,20 @@ html[lang="uk"] .explore-group[data-group="surreal"] .group-head::after{content:
     background:radial-gradient(ellipse 78% 39% at 73% 64%,rgba(111,137,164,.52) 0%,rgba(111,137,164,.3) 52%,transparent 86%)!important
   }
 }
+
+
+/* FASHION EDITORIAL — restore the pre-Dec-15 backdrop shape, color, and placement. */
+#selected-projects .project-fashion .carousel::before{
+  width:calc(100vw + 20%)!important;height:122%!important;left:7%!important;top:-13%!important;
+  background:#e6e1d7!important;
+  border-radius:46% 54% 61% 39% / 43% 39% 61% 57%!important;
+  transform:rotate(-8deg)!important;filter:none!important
+}
+@media(max-width:700px){
+  #selected-projects .project-fashion .carousel::before{
+    width:calc(100vw + 20%)!important;height:100%!important;left:-10%!important;top:0!important;
+    background:#e6e1d7!important;
+    border-radius:46% 54% 61% 39% / 43% 39% 61% 57%!important;
+    transform:rotate(-7deg)!important;filter:none!important
+  }
+}
