@@ -1,7 +1,7 @@
 /* Free editorial confetti, scattered across the page; only the footer sun remains from the previous pass. */
 body{position:relative}
-body::after{content:"";position:absolute;z-index:1;top:0;right:0;bottom:0;left:0;pointer-events:none;background-image:url("decorations-desktop.svg?v=20261216-23");background-size:100% 100%;background-repeat:no-repeat;opacity:.96}
-@media(max-width:700px){body::after{background-image:url("decorations-mobile.svg?v=20261216-23");opacity:.86}}
+body::after{content:"";position:absolute;z-index:1;top:0;right:0;bottom:0;left:0;pointer-events:none;background-image:url("decorations-desktop.svg?v=20261216-24");background-size:100% 100%;background-repeat:no-repeat;opacity:.96}
+@media(max-width:700px){body::after{background-image:url("decorations-mobile.svg?v=20261216-24");opacity:.86}}
 @media(prefers-reduced-motion:reduce){body::after{transition:none}}
 
 
