@@ -2,3 +2,6 @@
 
 /* Keep project media above the decorative overlay. */
 .carousel{z-index:3}.work-item{z-index:3}.slide{z-index:4!important}.slide.is-active{z-index:5!important}.work-item img,.work-item video{position:relative;z-index:4}
+
+/* Protect full media blocks from decorative overprint. */
+.project,.work-grid{position:relative;z-index:3}
