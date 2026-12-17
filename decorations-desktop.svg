@@ -71,6 +71,6 @@
 <path d="M-8 0 C-25 265 -260 706 -520 950 C-133 884 162 884 520 950 C267 670 25 217 8 0 Z" fill="url(#creativeBeamLength)" filter="url(#beamBlur)"/>
 <path d="M-3 0 C-14 265 -105 706 -210 884 C-67 840 67 840 210 884 C105 670 14 217 3 0 Z" fill="url(#creativeBeamCore)" filter="url(#beamCoreBlur)"/>
 </g>
-<g transform="translate(1270 5680) rotate(-14)" opacity=".92"><svg x="0" y="0" width="230" height="110" viewBox="0 0 480 230" preserveAspectRatio="none" overflow="hidden"><use href="#paintAssetTeal"/></svg></g>
+<g transform="translate(1350 5820) rotate(-14)" opacity=".92"><svg x="0" y="0" width="230" height="110" viewBox="0 0 480 230" preserveAspectRatio="none" overflow="hidden"><use href="#paintAssetTeal"/></svg></g>
 <g transform="translate(200 6980) rotate(11)" opacity=".9"><svg x="0" y="0" width="250" height="120" viewBox="0 0 480 230" preserveAspectRatio="none" overflow="hidden"><use href="#paintAssetBlue"/></svg></g>
 </svg>
