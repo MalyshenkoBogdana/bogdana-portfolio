@@ -36,7 +36,7 @@
 </g>
 
 
-<g transform="translate(255 4120) scale(0.34)" opacity=".97"><use href="#fireworkArt" filter="url(#fireworkRose)"/></g>
+<g transform="translate(200 4120) scale(0.42)" opacity=".97"><use href="#fireworkArt" filter="url(#fireworkRose)"/></g>
 <g stroke-linecap="round" stroke-linejoin="round">
 
 
@@ -59,9 +59,9 @@
 <g transform="translate(1378 3192) rotate(12)" opacity=".86"><svg x="0" y="0" width="96" height="46" viewBox="0 0 480 230" preserveAspectRatio="none" overflow="hidden"><use href="#paintAssetTeal"/></svg></g></g></g>
 
 
-<g transform="translate(1390 1900) scale(0.72)" opacity=".96"><use href="#fireworkArt" filter="url(#fireworkTeal)"/></g>
+
 <g transform="translate(1500 4450) scale(0.88)" opacity=".96"><use href="#fireworkArt" filter="url(#fireworkBlue)"/></g>
-<g transform="translate(1520 3500) scale(0.44)" opacity=".96"><use href="#fireworkArt" filter="url(#fireworkRose)"/></g>
+<g transform="translate(1520 3800) scale(0.44)" opacity=".96"><use href="#fireworkArt" filter="url(#fireworkRose)"/></g>
 
 <g transform="translate(1580 3700) rotate(19) scale(0.68)" opacity=".96"><path d="M-12 0C-38 390-174 920-310 1300C-85 1155 86 1162 310 1300C172 910 38 325 12 0Z" fill="url(#beamRose)" filter="url(#beamBlur)"/><path d="M-12 0C-38 390-174 920-310 1300C-85 1155 86 1162 310 1300C172 910 38 325 12 0Z" fill="url(#beamRose)" opacity="0.48"/><path d="M-4 0C-19 360-78 850-120 1160C-42 1117 42 1117 120 1160C78 850 19 360 4 0Z" fill="url(#beamRoseCore)" filter="url(#beamCoreBlur)"/><path d="M-4 0C-19 360-78 850-120 1160C-42 1117 42 1117 120 1160C78 850 19 360 4 0Z" fill="url(#beamRoseCore)" opacity="0.48"/><circle r="18" fill="url(#glintGold)" filter="url(#fireworkGlow)"/><circle r="3.2" fill="#fffdf5" opacity=".84"/></g>
 
