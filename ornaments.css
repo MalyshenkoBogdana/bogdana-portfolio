@@ -1,7 +1,12 @@
 /* Free editorial confetti, scattered across the page; only the footer sun remains from the previous pass. */
 body{position:relative}
-body::after{content:"";position:absolute;z-index:1;top:0;right:0;bottom:0;left:0;pointer-events:none;background-image:url("decorations-desktop.svg?v=20261217-57");background-size:100% 100%;background-repeat:no-repeat;opacity:.96}
-@media(max-width:700px){body::after{background-image:url("decorations-mobile.svg?v=20261217-57");opacity:.86}}
+body::after{content:"";position:absolute;z-index:1;top:0;right:0;bottom:0;left:0;pointer-events:none;background-image:url("decorations-desktop.svg?v=20261217-58");background-size:100% 100%;background-repeat:no-repeat;opacity:.96}
+@media(max-width:700px){body::after{background-image:url("decorations-mobile.svg?v=20261217-58");opacity:.86}}
 @media(prefers-reduced-motion:reduce){body::after{transition:none}}
 
 
+
+@media(max-width:700px){
+#creative-explorations .explore-intro{position:relative;isolation:isolate}
+#creative-explorations .explore-intro::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:-8vw;top:-16px;width:100vw;height:190px;clip-path:polygon(72% 0,81% 0,100% 100%,0 100%);background:linear-gradient(166deg,rgba(118,209,205,0) 4%,rgba(118,209,205,.12) 42%,rgba(118,209,205,.3) 76%,rgba(118,209,205,.12) 100%);filter:blur(12px)}
+}
