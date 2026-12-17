@@ -55,6 +55,6 @@
 <path d="M-7 0 C-20 196 -170 494 -350 650 C-89 598 108 598 350 650 C172 459 20 159 7 0 Z" fill="url(#creativeBeamLength)" filter="url(#beamBlur)"/>
 <path d="M-3 0 C-12 196 -72 494 -145 603 C-47 575 47 575 145 603 C72 459 12 159 3 0 Z" fill="url(#creativeBeamCore)" filter="url(#beamCoreBlur)"/>
 </g>
-<g transform="translate(300 6720) rotate(-14)" opacity=".9"><svg x="0" y="0" width="82" height="39" viewBox="0 0 480 230" preserveAspectRatio="none" overflow="hidden"><use href="#paintAssetTeal"/></svg></g>
+<g transform="translate(327 6900) rotate(-14)" opacity=".9"><svg x="0" y="0" width="82" height="39" viewBox="0 0 480 230" preserveAspectRatio="none" overflow="hidden"><use href="#paintAssetTeal"/></svg></g>
 <g transform="translate(48 8290) rotate(11)" opacity=".9"><svg x="0" y="0" width="94" height="45" viewBox="0 0 480 230" preserveAspectRatio="none" overflow="hidden"><use href="#paintAssetBlue"/></svg></g>
 </svg>
