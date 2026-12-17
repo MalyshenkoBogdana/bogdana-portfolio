@@ -77,7 +77,7 @@
 <circle cx="-17" cy="8" r="16" fill="url(#bokehRoseNew)" filter="url(#bokehSoftNew)"/><circle cx="-17" cy="8" r="5" fill="url(#bokehRoseNew)"/>
 <circle cx="12" cy="-8" r="12" fill="url(#bokehAmberNew)" filter="url(#bokehSoftNew)"/><circle cx="12" cy="-8" r="4" fill="url(#bokehAmberNew)"/>
 <g transform="translate(0 0)"><circle r="21" fill="url(#bokehRoseNew)" filter="url(#bokehBloomNew)"/><path d="M-25 0Q0-1 25 0Q0 1-25 0M0-25Q1 0 0 25Q-1 0 0-25M-15-15Q0-1 15 15Q1 0-15-15M15-15Q0-1-15 15Q-1 0 15-15" fill="url(#sparkLineNew)" opacity=".72"/><circle r="2.8" fill="#fff"/></g></g>
-<g transform="translate(35 7040)" opacity=".8">
+<g transform="translate(354 7040)" opacity=".8">
 <circle cx="15" cy="4" r="14" fill="url(#bokehBlueNew)" filter="url(#bokehSoftNew)"/><circle cx="15" cy="4" r="4.6" fill="url(#bokehBlueNew)"/>
 <circle cx="-9" cy="-10" r="9" fill="url(#bokehRoseNew)" filter="url(#bokehSoftNew)"/><circle cx="-9" cy="-10" r="3" fill="url(#bokehRoseNew)"/>
 <g transform="translate(0 2)"><circle r="18" fill="url(#bokehBlueNew)" filter="url(#bokehBloomNew)"/><path d="M-21 0Q0-1 21 0Q0 1-21 0M0-21Q1 0 0 21Q-1 0 0-21" fill="url(#sparkLineNew)" opacity=".7"/><circle r="2.4" fill="#fff"/></g></g>
