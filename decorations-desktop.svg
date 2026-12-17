@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 7600" preserveAspectRatio="none">
-<style><![CDATA[@media(max-width:1400px){#surrealFirework{transform-box:view-box;transform-origin:0 0;transform:translate(-15px,4120px) scale(.9)}}]]></style>
+<style><![CDATA[@media(max-width:1400px){#surrealFirework{transform-box:view-box;transform-origin:0 0;transform:translate(-85px,4120px) scale(.9)}}]]></style>
 
 <defs>
 <filter id="brushEdge" x="-8%" y="-65%" width="116%" height="230%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".045 .31" numOctaves="1" seed="19" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter>
