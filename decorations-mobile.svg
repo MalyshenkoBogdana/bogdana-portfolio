@@ -64,12 +64,12 @@
 </g>
 <g transform="translate(315 6920) rotate(-14)" opacity=".9"><svg x="0" y="0" width="70" height="34" viewBox="0 0 480 230" preserveAspectRatio="none" overflow="hidden"><use href="#paintAssetTeal"/></svg></g>
 <g transform="translate(48 8350) rotate(11)" opacity=".9"><svg x="0" y="0" width="94" height="45" viewBox="0 0 480 230" preserveAspectRatio="none" overflow="hidden"><use href="#paintAssetBlue"/></svg></g>
-<g transform="translate(354 1570)" opacity=".98">
+<g transform="translate(354 1570) scale(1.35)" opacity=".98">
 <circle cx="-16" cy="7" r="17" fill="url(#bokehAmberNew)" filter="url(#bokehSoftNew)"/><circle cx="-16" cy="7" r="6" fill="url(#bokehAmberNew)"/>
 <circle cx="5" cy="-11" r="11" fill="url(#bokehRoseNew)" filter="url(#bokehSoftNew)"/><circle cx="5" cy="-11" r="3.7" fill="url(#bokehRoseNew)"/>
 <circle cx="20" cy="9" r="8" fill="url(#bokehAmberNew)" filter="url(#bokehBloomNew)"/><circle cx="20" cy="9" r="2.8" fill="#fff5d6"/>
 <g transform="translate(1 16)"><circle r="16" fill="url(#bokehAmberNew)" filter="url(#bokehBloomNew)"/><path d="M-20 0Q0-1 20 0Q0 1-20 0M0-20Q1 0 0 20Q-1 0 0-20M-12-12Q0-1 12 12Q1 0-12-12M12-12Q0-1-12 12Q-1 0 12-12" fill="url(#sparkLineNew)" opacity=".72"/><circle r="2.4" fill="#fff"/></g></g>
-<g transform="translate(354 3640)" opacity=".98">
+<g transform="translate(354 3640) scale(1.35)" opacity=".98">
 <circle cx="-15" cy="8" r="14" fill="url(#bokehTealNew)" filter="url(#bokehSoftNew)"/><circle cx="-15" cy="8" r="4.8" fill="url(#bokehTealNew)"/>
 <circle cx="13" cy="-8" r="10" fill="url(#bokehBlueNew)" filter="url(#bokehSoftNew)"/><circle cx="13" cy="-8" r="3.4" fill="url(#bokehBlueNew)"/>
 <g><circle r="19" fill="url(#bokehTealNew)" filter="url(#bokehBloomNew)"/><path d="M-23 0Q0-1 23 0Q0 1-23 0M0-23Q1 0 0 23Q-1 0 0-23M-14-14Q0-1 14 14Q1 0-14-14M14-14Q0-1-14 14Q-1 0 14-14" fill="url(#sparkLineNew)" opacity=".7"/><circle r="2.5" fill="#f5ffff"/></g></g>
