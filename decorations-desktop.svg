@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 7600" preserveAspectRatio="none">
-<style><![CDATA[@media(max-width:1400px){ #surrealFirework{transform-box:view-box;transform-origin:0 0;transform:translate(-197px,4110px) scale(.9)}#footerSparkle{transform-box:view-box;transform-origin:0 0;transform:translate(850px,7280px) scale(.82)}}@media(max-width:700px){#ideaSparkleTrail{transform-box:view-box;transform-origin:0 0;transform:scale(.45)}}]]></style>
+<style><![CDATA[@media(max-width:1400px){ #surrealFirework{transform-box:view-box;transform-origin:0 0;transform:translate(-237px,4100px) scale(.9)}#footerSparkle{transform-box:view-box;transform-origin:0 0;transform:translate(850px,7280px) scale(.82)}}@media(max-width:700px){#ideaSparkleTrail{transform-box:view-box;transform-origin:0 0;transform:scale(.45)}}]]></style>
 
 <defs>
 <filter id="brushEdge" x="-8%" y="-65%" width="116%" height="230%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".045 .31" numOctaves="1" seed="19" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter>
@@ -45,7 +45,7 @@
 </g>
 
 
-<g id="surrealFirework" transform="translate(103 4110) scale(0.9)" opacity=".97"><use href="#fireworkArt" filter="url(#fireworkRose)"/></g>
+<g id="surrealFirework" transform="translate(63 4100) scale(0.9)" opacity=".97"><use href="#fireworkArt" filter="url(#fireworkRose)"/></g>
 <g stroke-linecap="round" stroke-linejoin="round">
 
 
@@ -70,7 +70,7 @@
 
 
 <g transform="translate(1500 4450) scale(0.88)" opacity=".96"><use href="#fireworkArt" filter="url(#fireworkBlue)"/></g>
-<g transform="translate(1520 3530) scale(0.44)" opacity=".96"><use href="#fireworkArt" filter="url(#fireworkCherry)"/></g>
+<g transform="translate(1520 3560) scale(0.44)" opacity=".96"><use href="#fireworkArt" filter="url(#fireworkCherry)"/></g>
 
 <g transform="translate(1580 3700) rotate(19) scale(0.68)" opacity=".96"><path d="M-12 0C-38 390-174 920-310 1300C-85 1155 86 1162 310 1300C172 910 38 325 12 0Z" fill="url(#beamRose)" filter="url(#beamBlur)"/><path d="M-12 0C-38 390-174 920-310 1300C-85 1155 86 1162 310 1300C172 910 38 325 12 0Z" fill="url(#beamRose)" opacity="0.48"/><path d="M-4 0C-19 360-78 850-120 1160C-42 1117 42 1117 120 1160C78 850 19 360 4 0Z" fill="url(#beamRoseCore)" filter="url(#beamCoreBlur)"/><path d="M-4 0C-19 360-78 850-120 1160C-42 1117 42 1117 120 1160C78 850 19 360 4 0Z" fill="url(#beamRoseCore)" opacity="0.48"/><circle r="18" fill="url(#glintGold)" filter="url(#fireworkGlow)"/><circle r="3.2" fill="#fffdf5" opacity=".84"/></g>
 
@@ -104,5 +104,25 @@
 <circle cx="58" cy="15" r="28" fill="url(#bokehTealNew)" filter="url(#bokehBloomNew)"/><circle cx="58" cy="15" r="4.5" fill="#f5ffff" filter="url(#bokehSoftNew)"/>
 <path d="M58-2Q60 13 73 15Q60 17 58 32Q56 17 43 15Q56 13 58-2" fill="url(#sparkLineNew)" opacity=".86"/>
 <circle cx="-88" cy="-25" r="4.5" fill="#fff8e4"/><circle cx="-70" cy="40" r="3.2" fill="#fff"/><circle cx="-15" cy="42" r="4" fill="#ffe5ed"/><circle cx="40" cy="-50" r="3.6" fill="#fff6d7"/><circle cx="92" cy="-14" r="4" fill="#fff"/><circle cx="86" cy="43" r="3" fill="#fff4cf"/><circle cx="26" cy="49" r="2.8" fill="#d9fffa"/>
+</g>
+
+<g id="fragranceSparkleCluster" transform="translate(165 3680) scale(1.12)" opacity=".98">
+<circle cx="-54" cy="6" r="34" fill="url(#bokehAmberNew)" filter="url(#bokehBloomNew)"/><circle cx="-54" cy="6" r="5.2" fill="#fffdf5" filter="url(#bokehSoftNew)"/>
+<path d="M-54-21Q-51 3-29 6Q-51 9-54 33Q-57 9-79 6Q-57 3-54-21" fill="url(#sparkLineNew)" opacity=".9"/>
+<circle cx="5" cy="-18" r="29" fill="url(#bokehRoseNew)" filter="url(#bokehBloomNew)"/><circle cx="5" cy="-18" r="4.2" fill="#fff" filter="url(#bokehSoftNew)"/>
+<path d="M5-39Q7-20 23-18Q7-16 5 3Q3-16-13-18Q3-20 5-39" fill="url(#sparkLineNew)" opacity=".88"/>
+<circle cx="53" cy="14" r="26" fill="url(#bokehTealNew)" filter="url(#bokehBloomNew)"/><circle cx="53" cy="14" r="3.8" fill="#f5ffff" filter="url(#bokehSoftNew)"/>
+<path d="M53-4Q55 12 67 14Q55 16 53 32Q51 16 39 14Q51 12 53-4" fill="url(#sparkLineNew)" opacity=".84"/>
+<circle cx="-89" cy="-24" r="3.3" fill="#fff8e5"/><circle cx="-76" cy="44" r="2.7" fill="#fff"/><circle cx="-22" cy="41" r="3.1" fill="#ffe5ed"/><circle cx="34" cy="-48" r="3.4" fill="#fff4d8"/><circle cx="86" cy="-15" r="3.5" fill="#fff"/><circle cx="78" cy="44" r="2.8" fill="#fff1cb"/><circle cx="23" cy="48" r="2.5" fill="#e3fffc"/>
+</g>
+
+<g id="fashionObjectsSparkleCluster" transform="translate(165 6020) scale(1.12)" opacity=".98">
+<circle cx="-54" cy="6" r="34" fill="url(#bokehGoldNew)" filter="url(#bokehBloomNew)"/><circle cx="-54" cy="6" r="5.2" fill="#fffdf5" filter="url(#bokehSoftNew)"/>
+<path d="M-54-21Q-51 3-29 6Q-51 9-54 33Q-57 9-79 6Q-57 3-54-21" fill="url(#sparkLineNew)" opacity=".9"/>
+<circle cx="5" cy="-18" r="29" fill="url(#bokehRoseNew)" filter="url(#bokehBloomNew)"/><circle cx="5" cy="-18" r="4.2" fill="#fff" filter="url(#bokehSoftNew)"/>
+<path d="M5-39Q7-20 23-18Q7-16 5 3Q3-16-13-18Q3-20 5-39" fill="url(#sparkLineNew)" opacity=".88"/>
+<circle cx="53" cy="14" r="26" fill="url(#bokehTealNew)" filter="url(#bokehBloomNew)"/><circle cx="53" cy="14" r="3.8" fill="#f5ffff" filter="url(#bokehSoftNew)"/>
+<path d="M53-4Q55 12 67 14Q55 16 53 32Q51 16 39 14Q51 12 53-4" fill="url(#sparkLineNew)" opacity=".84"/>
+<circle cx="-89" cy="-24" r="3.3" fill="#fff8e5"/><circle cx="-76" cy="44" r="2.7" fill="#fff"/><circle cx="-22" cy="41" r="3.1" fill="#ffe5ed"/><circle cx="34" cy="-48" r="3.4" fill="#fff4d8"/><circle cx="86" cy="-15" r="3.5" fill="#fff"/><circle cx="78" cy="44" r="2.8" fill="#fff1cb"/><circle cx="23" cy="48" r="2.5" fill="#e3fffc"/>
 </g>
 </svg>
