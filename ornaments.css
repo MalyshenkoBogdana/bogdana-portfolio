@@ -1,7 +1,7 @@
 /* Free editorial confetti, scattered across the page; only the footer sun remains from the previous pass. */
 body{position:relative}
-body::after{content:"";position:absolute;z-index:1;top:0;right:0;bottom:0;left:0;pointer-events:none;background-image:url("decorations-desktop.svg?v=20261220-111");background-size:100% 100%;background-repeat:no-repeat;opacity:.96}
-@media(max-width:700px){body::after{background-image:url("decorations-mobile.svg?v=20261220-111");opacity:.86}}
+body::after{content:"";position:absolute;z-index:1;top:0;right:0;bottom:0;left:0;pointer-events:none;background-image:url("decorations-desktop.svg?v=20261220-112");background-size:100% 100%;background-repeat:no-repeat;opacity:.96}
+@media(max-width:700px){body::after{background-image:url("decorations-mobile.svg?v=20261220-112");opacity:.86}}
 @media(prefers-reduced-motion:reduce){body::after{transition:none}}
 
 
@@ -11,6 +11,6 @@ body::after{content:"";position:absolute;z-index:1;top:0;right:0;bottom:0;left:0
 #creative-explorations .explore-intro::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:-8vw;top:-16px;width:100vw;height:190px;clip-path:polygon(0 0,9% 0,100% 100%,0 100%);background:linear-gradient(22deg,rgba(255,251,239,0) 4%,rgba(255,250,230,.3) 36%,rgba(255,244,216,.56) 68%,rgba(255,239,210,.3) 100%);filter:blur(20px)}
 }
 /* Keep the restored sparkle anchored to the contact section on desktop. */
-.contact::after{content:"";position:absolute;z-index:2;pointer-events:none;left:48%;top:43%;width:170px;height:140px;background:url("footer-sparkle.svg?v=20261220-111") center/contain no-repeat}
+.contact::after{content:"";position:absolute;z-index:2;pointer-events:none;left:48%;top:43%;width:170px;height:140px;background:url("footer-sparkle.svg?v=20261220-112") center/contain no-repeat}
 @media(max-width:1400px){.contact::after{left:48%;width:150px;height:120px}}
 @media(max-width:700px){.contact::after{display:none}}
