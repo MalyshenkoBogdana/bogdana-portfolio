@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 7600" preserveAspectRatio="none">
-<style><![CDATA[@media(max-width:1400px){ #surrealFirework{transform-box:view-box;transform-origin:0 0;transform:translate(-197px,4110px) scale(.9)}#footerSparkle{transform-box:view-box;transform-origin:0 0;transform:translate(850px,7280px) scale(.82)}}@media(max-width:700px){#ideaSparkleTrail{transform-box:view-box;transform-origin:0 0;transform:scale(.45)}}]]></style>
+<style><![CDATA[@media(max-width:1400px){ #surrealFirework{transform-box:view-box;transform-origin:0 0;transform:translate(-247px,4090px) scale(.9)}#footerSparkle{transform-box:view-box;transform-origin:0 0;transform:translate(850px,7280px) scale(.82)}}@media(max-width:700px){#ideaSparkleTrail{transform-box:view-box;transform-origin:0 0;transform:scale(.45)}}]]></style>
 
 <defs>
 <filter id="brushEdge" x="-8%" y="-65%" width="116%" height="230%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".045 .31" numOctaves="1" seed="19" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter>
@@ -45,7 +45,7 @@
 </g>
 
 
-<g id="surrealFirework" transform="translate(103 4110) scale(0.9)" opacity=".97"><use href="#fireworkArt" filter="url(#fireworkRose)"/></g>
+<g id="surrealFirework" transform="translate(53 4090) scale(0.9) opacity=".97"><use href="#fireworkArt" filter="url(#fireworkRose)"/></g>
 <g stroke-linecap="round" stroke-linejoin="round">
 
 
