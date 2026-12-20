@@ -126,4 +126,5 @@
 <path d="M53-4Q55 12 67 14Q55 16 53 32Q51 16 39 14Q51 12 53-4" fill="url(#sparkLineNew)" opacity=".84"/>
 <circle cx="-89" cy="-24" r="3.3" fill="#fff8e5"/><circle cx="-76" cy="44" r="2.7" fill="#fff"/><circle cx="-22" cy="41" r="3.1" fill="#ffe5ed"/><circle cx="34" cy="-48" r="3.4" fill="#fff4d8"/><circle cx="86" cy="-15" r="3.5" fill="#fff"/><circle cx="78" cy="44" r="2.8" fill="#fff1cb"/><circle cx="23" cy="48" r="2.5" fill="#e3fffc"/>
 </g>
+<g id="footerSparkle" transform="translate(500 7280) scale(.82)" opacity=".98"><circle cx="-25" cy="9" r="22" fill="url(#bokehBlueNew)" filter="url(#bokehBloomNew)"/><circle cx="-25" cy="9" r="6" fill="url(#bokehBlueNew)"/><circle cx="19" cy="-6" r="15" fill="url(#bokehBlueNew)" filter="url(#bokehSoftNew)"/><circle cx="19" cy="-6" r="4" fill="#fff9e7"/><g><circle r="19" fill="url(#bokehBlueNew)" filter="url(#bokehBloomNew)"/><path d="M-25 0Q0-1.2 25 0Q0 1.2-25 0M0-25Q1.2 0 0 25Q-1.2 0 0-25M-15-15Q0-1 15 15Q1 0-15-15M15-15Q0-1-15 15Q-1 0 15-15" fill="url(#sparkLineNew)" opacity=".94"/><circle r="3" fill="#fff"/></g>
 </svg>
