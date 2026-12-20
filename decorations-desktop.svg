@@ -107,5 +107,5 @@
 <circle cx="-102" cy="-18" r="4.5" fill="#fff8e4"/><circle cx="-80" cy="47" r="3.2" fill="#fff"/><circle cx="-30" cy="58" r="4" fill="#ffe5ed"/><circle cx="40" cy="-57" r="3.6" fill="#fff6d7"/><circle cx="111" cy="-8" r="4" fill="#fff"/><circle cx="84" cy="46" r="3" fill="#fff4cf"/><circle cx="23" cy="50" r="2.8" fill="#d9fffa"/><circle cx="-112" cy="14" r="2.4" fill="#fff2d4"/><circle cx="73" cy="-61" r="2.6" fill="#ffe8ef"/><circle cx="-5" cy="-73" r="2.9" fill="#fff"/>
 </g>
 
-<g id="footerSparkle" transform="translate(500 7280) scale(.82)" opacity=".98"><circle cx="-25" cy="9" r="22" fill="url(#bokehBlueNew)" filter="url(#bokehBloomNew)"/><circle cx="-25" cy="9" r="6" fill="url(#bokehBlueNew)"/><circle cx="19" cy="-6" r="15" fill="url(#bokehBlueNew)" filter="url(#bokehSoftNew)"/><circle cx="19" cy="-6" r="4" fill="#fff9e7"/><g><circle r="19" fill="url(#bokehBlueNew)" filter="url(#bokehBloomNew)"/><path d="M-25 0Q0-1.2 25 0Q0 1.2-25 0M0-25Q1.2 0 0 25Q-1.2 0 0-25M-15-15Q0-1 15 15Q1 0-15-15M15-15Q0-1-15 15Q-1 0 15-15" fill="url(#sparkLineNew)" opacity=".94"/><circle r="3" fill="#fff"/></g><circle cx="-46" cy="-18" r="2.7" fill="#fff8e4"/><circle cx="42" cy="17" r="3.3" fill="#fff"/><circle cx="50" cy="-28" r="1.8" fill="#fff0c1"/><circle cx="-40" cy="34" r="2" fill="#fff"/></g>
+
 </svg>
