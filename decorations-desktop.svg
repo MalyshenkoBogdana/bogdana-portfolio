@@ -45,7 +45,7 @@
 </g>
 
 
-<g id="surrealFirework" transform="translate(53 4090) scale(0.9)" opacity=".97"><use href="#fireworkArt" filter="url(#fireworkRose)"/></g>
+<g id="surrealFirework" transform="translate(3 4090) scale(0.9)" opacity=".97"><use href="#fireworkArt" filter="url(#fireworkRose)"/></g>
 <g stroke-linecap="round" stroke-linejoin="round">
 
 
