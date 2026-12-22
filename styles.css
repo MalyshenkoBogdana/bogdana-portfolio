@@ -5,5 +5,3 @@
 
 /* Protect full media blocks from decorative overprint. */
 .project,.work-grid{position:relative;z-index:3}
-
-html[lang="uk"] .hero h1 .uk-underline{position:relative;display:inline-block;z-index:0}html[lang="uk"] .hero h1 .uk-underline::after{content:"";position:absolute;z-index:-1;left:3%;right:-2%;bottom:.03em;height:.17em;background:#f4c9c0;clip-path:polygon(0 42%,12% 30%,29% 40%,46% 22%,63% 38%,80% 27%,100% 18%,97% 76%,78% 85%,62% 74%,44% 91%,26% 75%,8% 86%);transform:rotate(-1deg)}
