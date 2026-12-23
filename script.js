@@ -44,7 +44,7 @@ const mediaManifest = {
   'gallery:surreal|BABY DRAGON PIZZA CHEF': 'assets/explorations/surreal-dragon-chef.mp4'
 };
 const explorationData = [
-  {id:'beauty',title:{uk:'КРАСА Й ПРОДУКТИ',en:'BEAUTY & PRODUCT'},description:{uk:'Кампанії про красу й предмети: виразні образи, фактури та настрій.',en:'Beauty, product imagery and sensory visual concepts.'},layout:'beauty',items:[['DIOR ADDICT LIP GLOW OIL 104 BLACK CHERRY','IMAGE'],['PINK LIQUID — CANDY POP BEAUTY','IMAGE'],['CARAMEL BONBONS','VIDEO']]},
+  {id:'beauty',title:{uk:'КРАСА Й ПРЕДМЕТНИЙ ДИЗАЙН',en:'BEAUTY & PRODUCT'},description:{uk:'Візуальні історії про красу й предметний дизайн: виразні образи, фактури та настрій.',en:'Beauty, product imagery and sensory visual concepts.'},layout:'beauty',items:[['DIOR ADDICT LIP GLOW OIL 104 BLACK CHERRY','IMAGE'],['PINK LIQUID — CANDY POP BEAUTY','IMAGE'],['CARAMEL BONBONS','VIDEO']]},
   {id:'surreal',title:{uk:'СЮРРЕАЛІЗМ І ГРА',en:'SURREAL & PLAYFUL'},description:{uk:'Уявні світи, сюрреалістичні образи та несподівані історії.',en:'Imaginative worlds, surreal concepts and unexpected visual storytelling.'},layout:'surreal',items:[['GIANT STRAWBERRY CAKE','IMAGE'],['LEMON HOTEL','IMAGE'],['BABY DRAGON PIZZA CHEF','VIDEO'],['MANGO PASSION COCKTAIL','IMAGE']]},
   {id:'fashion',title:{uk:'МОДА Й ОБ’ЄКТИ',en:'FASHION & OBJECTS'},description:{uk:'Модні образи, виразні предмети й сміливі візуальні експерименти.',en:'Fashion-inspired visuals, statement objects and experimental aesthetics.'},layout:'fashion',items:[['THE WIND DRESS','VIDEO'],['GLITTER MAKEUP','IMAGE'],['THE IMPOSSIBLE BAG — DIOR LADY D-LITE','IMAGE']]},
 ];
