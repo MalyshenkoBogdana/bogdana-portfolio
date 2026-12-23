@@ -12,3 +12,6 @@ body::after{content:"";position:absolute;z-index:1;top:0;right:0;bottom:0;left:0
 }
 
 @media(min-width:701px){body.ua-page::after{background-image:url("decorations-desktop-ua-v2.svg?v=20261223-lampwarm")!important}}
+
+/* Ukrainian hero underline: align the brush beneath “стають”. */
+@media(min-width:701px){body.ua-page .hero-title-wrap::after{left:25%;top:30%;width:clamp(190px,23vw,300px)}}
